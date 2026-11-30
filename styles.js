@@ -2253,6 +2253,61 @@ window.LIB = {
    ]
   },
   {
+   "id": "s183",
+   "name": "Живописная манхва, холодный свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:old_xian::, 0.9::artist:nickel_nike::, 0.8::chanoo_artz::, 0.6::guigui_rongrong::, 0.4::aquiboni::, year 2026, manhwa, clean lineart, painterly dimensional shading, detailed eyes, high contrast shading, cold lighting",
+   "k": "083f62a4a1",
+   "kinds": [
+    "Манхва",
+    "Арт"
+   ]
+  },
+  {
+   "id": "s184",
+   "name": "Холодная бледная милота",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.7::artist:chengongzi123 ::, 0.8::tsuta1218 ::, 0.6::artist:ratatatat74 ::, artist:lubya, 0.5::matofu::, year 2026, cute style, cold colours, pale colors, soft lighting, detailed eyes",
+   "k": "190e3b7657",
+   "kinds": []
+  },
+  {
+   "id": "s185",
+   "name": "Тёплый персик, резкий",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::aquiboni::, 0.7::akechisu1 ::, 0.8::pururu ru6 ::, 0.6::itslopezz::, 0.5::wiistef::, 0.4::trym hinano::, year 2026, pastel colours, cute shadows, sharp_focus",
+   "k": "b598502fbb",
+   "kinds": []
+  },
+  {
+   "id": "s186",
+   "name": "Яркий плоский закат",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::nyte tyde::, 1.0::xiaochunli::, 0.8::artist:izyumn::, 0.7::hbd_1025 ::, rii_abrego, 0.4::kohanyang::, year 2026, 2.0::no watermark::",
+   "k": "69bf827dee",
+   "kinds": []
+  },
+  {
+   "id": "s187",
+   "name": "Сепия, живопись",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:anarchy ptck, 1.1::artist:chanoo artz::, 0.9::artist:old_xian::, 0.7::artist:qianben_shan::, 0.6::artist:sum i::, year 2026, manhwa, sharp lineart, {{crosshatching}}, screentone, limited palette, spot color, high contrast, {{chiaroscuro}}, dramatic composition",
+   "k": "c1393619b6",
+   "kinds": [
+    "Арт"
+   ]
+  },
+  {
    "id": "umwti2xai",
    "name": "добавить нада",
    "model": "v5",
