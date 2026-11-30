@@ -2308,6 +2308,123 @@ window.LIB = {
    ]
   },
   {
+   "id": "s188",
+   "name": "Манхва-живопись, тёплый свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:old_xian::, 0.9::artist:nickel_nike::, 0.8::chanoo_artz::, 0.6::guigui_rongrong::, 0.4::aquiboni::, year 2026, manhwa, clean lineart, painterly dimensional shading, detailed eyes, high contrast shading, warm lighting, golden hour, rim light",
+   "k": "5c502d17b4",
+   "kinds": [
+    "Манхва",
+    "Арт"
+   ]
+  },
+  {
+   "id": "s189",
+   "name": "Манхва-живопись, тёмная",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:old_xian::, 0.9::artist:nickel_nike::, 0.7::artist:anarchy ptck::, 0.7::artist:nanji yuan zhumin::, 0.5::chanoo_artz::, year 2026, manhwa, sharp lineart, painterly dimensional shading, detailed eyes, {{chiaroscuro}}, dark, dramatic shadow, defined shadows, cold lighting, high contrast",
+   "k": "22b468787d",
+   "kinds": [
+    "Манхва",
+    "Арт",
+    "Тёмный"
+   ]
+  },
+  {
+   "id": "s190",
+   "name": "Манхва-живопись, мягкая",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.9::artist:old_xian::, 0.8::artist:nickel_nike::, 0.7::artist:lunar_(lunar_815)::, 0.6::aquiboni::, 0.5::akechisu1 ::, 0.4::artist:starember::, year 2026, manhwa, clean lineart, soft shading, painterly, detailed eyes, pastel colours, soft lighting, cute shadows",
+   "k": "182c066d21",
+   "kinds": [
+    "Манхва",
+    "Арт"
+   ]
+  },
+  {
+   "id": "s191",
+   "name": "Манхва-живопись, лёгкая",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:old_xian::, 0.85::artist:qianben_shan::, 0.7::artist:lunar_(lunar_815)::, 0.6::guigui_rongrong::, 0.4::artist:nickel_nike::, year 2026, manhwa, watercolor (medium), faux traditional media, textured, loose hatching, expressive linework, detailed eyes, rich saturated colors, cold lighting",
+   "k": "8cb16bebbc",
+   "kinds": [
+    "Манхва",
+    "Арт"
+   ]
+  },
+  {
+   "id": "s192",
+   "name": "Манхва-живопись, чёткая линия",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.1::chanoo_artz::, 0.8::artist:old_xian::, 0.7::sona_(lnjixn)::, 0.6::shouka_(ly880217)::, 0.6::artist:frozen 1022 ::, 0.5::artist:nickel_nike::, year 2026, manhwa, webtoon style, clean lineart, sharp lineart, painterly dimensional shading, detailed eyes, high contrast shading, cold lighting",
+   "k": "b549c23726",
+   "kinds": [
+    "Манхва",
+    "Арт",
+    "Линия"
+   ]
+  },
+  {
+   "id": "s193",
+   "name": "Аниме-кадр, контровой свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:mika pikazo::, 0.7::artist:lam (ramdayo)::, 0.5::artist:rella::, year 2026, vivid colors, neon lights, {colorful}, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::film grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres, ultra complexity, best illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "05e17da681",
+   "kinds": [
+    "Аниме",
+    "Тёмный"
+   ]
+  },
+  {
+   "id": "s194",
+   "name": "Аниме-кадр, мягкий",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:kantoku::, 0.6::artist:fuzichoco::, 0.5::artist:ningen mame::, year 2026, soft lighting, pastel colors, light particles, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::film grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres, ultra complexity, best illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "268588a874",
+   "kinds": [
+    "Аниме"
+   ]
+  },
+  {
+   "id": "s195",
+   "name": "Аниме-кадр, кино",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:redjuice::, 0.6::artist:wlop::, 0.6::artist:sy4 ::, year 2026, cinematic lighting, dramatic shadow, backlighting, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::film grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres, ultra complexity, best illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "e07963d45a",
+   "kinds": [
+    "Аниме"
+   ]
+  },
+  {
+   "id": "s196",
+   "name": "Аниме-кадр, ретро 90-х",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.5::artist:yoneyama mai::, retro artstyle, 1990s (style), cel shading, anime coloring, anime screenshot, 0.6::film grain::, 2d, animated, best quality, amazing quality, very aesthetic, highres, masterpiece, -2::artist collaboration::, no text",
+   "k": "7204518b3d",
+   "kinds": [
+    "Аниме",
+    "Ретро"
+   ]
+  },
+  {
    "id": "umwti2xai",
    "name": "добавить нада",
    "model": "v5",
