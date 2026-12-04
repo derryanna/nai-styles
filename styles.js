@@ -2832,6 +2832,16 @@ window.LIB = {
    "tags": "1::artist:nickel_nike::, 0.8::artist:lunar \\(lunar 815\\)::, 0.6::artist:yeej chan::, year 2026, ai-generated, dark lighting, adult faces, good hands, -1.6::bad hands::",
    "k": "c620e19ab3",
    "kinds": []
+  },
+  {
+   "id": "umx9fer1k",
+   "name": "white story",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.9:🧑‍🎨qing yan xia::, 0.8:🧑‍🎨bijian de linghun::, 0.7:🧑‍🎨mulihaohao::, 0.6:🧑‍🎨sukly::, 0.5:🧑‍🎨east 100::, 1.2::sketchy lineart::, variable line width, loose lineart, 1.2::ink wash::, brush strokes, watercolor, blotchy, 0.9::desaturated::, soft colors, muted colors, 0.8::spot color::, gold speckles, white background, fading edges, unfinished edges, 1.3::detailed face, beautiful face::, refined face, 1.2::gentle eyes, soft gaze::, detailed eyes, light eyes, relaxed eyelids, pale skin, detailed hair, very aesthetic, masterpiece, best quality, year 2025",
+   "k": "e26b24ac5f",
+   "kinds": []
   }
  ]
 };
