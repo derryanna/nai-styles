@@ -2842,6 +2842,16 @@ window.LIB = {
    "tags": "0.9:🧑‍🎨qing yan xia::, 0.8:🧑‍🎨bijian de linghun::, 0.7:🧑‍🎨mulihaohao::, 0.6:🧑‍🎨sukly::, 0.5:🧑‍🎨east 100::, 1.2::sketchy lineart::, variable line width, loose lineart, 1.2::ink wash::, brush strokes, watercolor, blotchy, 0.9::desaturated::, soft colors, muted colors, 0.8::spot color::, gold speckles, white background, fading edges, unfinished edges, 1.3::detailed face, beautiful face::, refined face, 1.2::gentle eyes, soft gaze::, detailed eyes, light eyes, relaxed eyelids, pale skin, detailed hair, very aesthetic, masterpiece, best quality, year 2025",
    "k": "e26b24ac5f",
    "kinds": []
+  },
+  {
+   "id": "umxai7ul8",
+   "name": "plakat",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "outdoors, ukiyo-e, retro artstyle, western comics (style), flat color, thick outlines, limited palette, muted color, glossy skin, paper texture, border, outside border, character name, japanese text",
+   "k": "7bd5c367b8",
+   "kinds": []
   }
  ]
 };
