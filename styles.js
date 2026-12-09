@@ -2852,6 +2852,16 @@ window.LIB = {
    "tags": "outdoors, ukiyo-e, retro artstyle, western comics (style), flat color, thick outlines, limited palette, muted color, glossy skin, paper texture, border, outside border, character name, japanese text",
    "k": "7bd5c367b8",
    "kinds": []
+  },
+  {
+   "id": "umxgo03mk",
+   "name": "gotodot",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.25:🧑‍🎨1o8k::, 1.15::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, muted colors, low contrast, desaturated palette, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting",
+   "k": "f18d20fa91",
+   "kinds": []
   }
  ]
 };
