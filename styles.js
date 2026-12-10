@@ -2425,6 +2425,43 @@ window.LIB = {
    ]
   },
   {
+   "id": "s197",
+   "name": "Тёплая живопись, закат",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.1::artist:1o8k::, 0.68::sasha khmel::, 0.8::en (e898n) ::, 0.32::quilm::, 0.56::lart_art1 ::, 0.56::cuso4 suiwabutu ::, sanbonzakura, 0.4::zero_q_0q ::, 0.72::teeniika::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, soft shading, subtle cel shading, muted colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, kaleidoscopic color accent, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "ccf3e310ed",
+   "kinds": [
+    "Арт"
+   ]
+  },
+  {
+   "id": "s198",
+   "name": "Рыхлый мазок, тёплый",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.3::artist:1o8k::, 0.51::sasha khmel::, 0.6::en (e898n) ::, 0.24::quilm::, 0.42::lart_art1 ::, 0.42::cuso4 suiwabutu ::, sanbonzakura, 0.3::zero_q_0q ::, 0.54::teeniika::, 1.2::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, muted colors, low contrast, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.2::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "49a42f457e",
+   "kinds": [
+    "Арт"
+   ]
+  },
+  {
+   "id": "s199",
+   "name": "Чистая живопись, пастель",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.9::artist:1o8k::, 0.85::sasha khmel::, 1.0::en (e898n) ::, 0.4::quilm::, 0.7::lart_art1 ::, 0.7::cuso4 suiwabutu ::, sanbonzakura, 0.5::zero_q_0q ::, 0.9::teeniika::, 0.9::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, clean coloring, soft shading, muted colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.5::cinematic filter::, kaleidoscopic color accent, cyberpunk pastel, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "49fd8547d6",
+   "kinds": [
+    "Арт",
+    "Пастель"
+   ]
+  },
+  {
    "id": "umwti2xai",
    "name": "добавить нада",
    "model": "v5",
