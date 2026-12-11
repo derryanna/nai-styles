@@ -2462,6 +2462,75 @@ window.LIB = {
    ]
   },
   {
+   "id": "s200",
+   "name": "Скетч тушью",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.51::sasha khmel::, 0.6::en (e898n) ::, 0.24::quilm::, 0.42::lart_art1 ::, 0.42::cuso4 suiwabutu ::, sanbonzakura, 0.3::zero_q_0q ::, 0.54::teeniika::, 0.5::artist:sui ishida::, 0.4::artist:huke::, 1.2::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, rough lineart, broken lineart, ink, sketch lines, hatching (texture), soft shading, muted colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.2::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "eb467c4fbb",
+   "kinds": [
+    "Линия"
+   ]
+  },
+  {
+   "id": "s201",
+   "name": "Ночь, контраст",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, 1.2::dark, high contrast, chiaroscuro::, rim lighting, deep shadows, dramatic lighting, rich colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "85f3488b1c",
+   "kinds": [
+    "Тёмный"
+   ]
+  },
+  {
+   "id": "s202",
+   "name": "Кожа и свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.1::artist:1o8k::, 0.68::sasha khmel::, 0.8::en (e898n) ::, 0.32::quilm::, 0.56::lart_art1 ::, 0.56::cuso4 suiwabutu ::, sanbonzakura, 0.8::zero_q_0q ::, 0.72::teeniika::, 0.5::artist:nocetus::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, soft shading, subtle cel shading, 1.2::shiny skin, skin texture::, blush, backlighting, glowing light, warm colors, toned, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "7e69b1f509",
+   "kinds": []
+  },
+  {
+   "id": "s203",
+   "name": "Синий час",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, 1.2::blue theme, cool colors::, twilight, moonlight, muted colors, low contrast, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.2::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "8f55805f4a",
+   "kinds": []
+  },
+  {
+   "id": "s204",
+   "name": "Мультик, плотная линия",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:1o8k::, 0.85::sasha khmel::, 1.0::en (e898n) ::, 0.4::quilm::, 0.7::lart_art1 ::, 0.7::cuso4 suiwabutu ::, sanbonzakura, 0.5::zero_q_0q ::, 0.9::teeniika::, 0.9::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, 1.2::toon (style), thick outlines, bold lineart::, cel shading, clean coloring, expressive, warm colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "736bbdfcee",
+   "kinds": [
+    "Мульт",
+    "Линия"
+   ]
+  },
+  {
+   "id": "s205",
+   "name": "Ручка по живописи",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.51::sasha khmel::, 0.6::en (e898n) ::, 0.24::quilm::, 0.42::lart_art1 ::, 0.42::cuso4 suiwabutu ::, sanbonzakura, 0.3::zero_q_0q ::, 0.54::teeniika::, 1.2::ballpoint pen (medium), sketch, crosshatching::, hatching (texture), broken lineart, 0.9::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, limited palette, sepia, muted colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.2::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "ca64229b68",
+   "kinds": [
+    "Арт"
+   ]
+  },
+  {
    "id": "umwti2xai",
    "name": "добавить нада",
    "model": "v5",
