@@ -2620,7 +2620,8 @@ window.LIB = {
    "k": "e8ed3843b9",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "scale": 7
   },
   {
    "id": "umwyovvgo",
@@ -2674,7 +2675,8 @@ window.LIB = {
    "house": false,
    "tags": "5::mimoza_(96mimo414)::,0.8::TheFlatfacadeds,shikisokuzeku76_::,tianliang_duohe_fangdongye,jacknife,yyb,0.7::omone_hokoma_agm:: HDR,通透画面,high dynamic range,-2::brightened::,-2::overexposure::, high complexity,high quality,best quality,-2::yellow themed,orange themed::,-2::sallow skin::,-2::warm colored::,-1::blue themed::,latest,newest,year 2026,year 2025",
    "k": "4ba8d86d04",
-   "kinds": []
+   "kinds": [],
+   "scale": 5.4
   },
   {
    "id": "umwyrxkq3",
@@ -2686,7 +2688,8 @@ window.LIB = {
    "k": "af245c34b8",
    "kinds": [
     "Глянец"
-   ]
+   ],
+   "scale": 6
   },
   {
    "id": "umwys07q2",
@@ -2698,7 +2701,8 @@ window.LIB = {
    "k": "003cac2239",
    "kinds": [
     "Линия"
-   ]
+   ],
+   "scale": 5.7
   },
   {
    "id": "umwys0zvs",
@@ -2710,7 +2714,8 @@ window.LIB = {
    "k": "66a683a051",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "scale": 4.8
   },
   {
    "id": "umwys1vww",
@@ -2720,7 +2725,8 @@ window.LIB = {
    "house": false,
    "tags": "2.3::artist:lunch (lunchicken):: 1.2::artist:dal_li_0130 :: 0.4::artist:mochizuki kei::, 0.3::artist:quuni::, 1.5::artist:liduke::, 0.9::artist:krenz, :: 1.2::void_0 :: 0.2::artist:momisan,:: 1.4::artist:healthyman:: :: 1::artist:arl,:: 0.8::artist:akipeko, 1.2::artist:suzumi_(ccroquette)::, 0.9::artist:mgmg_1012 ::0.8::artist:zero_q_0q:: ,detailed eyes, year 2025, year 2026, soft shading, high quality, best quality, masterpiece, ultra-detailed, detailed shading, vibrant colors, natural shadows, atmospheric perspective, highres, color harmony, balanced contrast, smooth gradients, depth of field, subtle bloom, very aesthetic, -0.1::censored::, ,masterpiece, 4::line_clare, :: 3::tegaki,:: 2::vector trace, clear line::",
    "k": "6ddd8d03e4",
-   "kinds": []
+   "kinds": [],
+   "scale": 5.3
   },
   {
    "id": "umwys46d6",
@@ -2730,7 +2736,8 @@ window.LIB = {
    "house": false,
    "tags": "<artist> 0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704):: </artist>, <style> year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text </style>",
    "k": "29a511bb89",
-   "kinds": []
+   "kinds": [],
+   "scale": 6
   },
   {
    "id": "umwys4umi",
@@ -2740,7 +2747,8 @@ window.LIB = {
    "house": false,
    "tags": "realistic, jaggy lines, abstract, 1.5::game cg, film grain, artist:solipsist, artist:croriin::, 1::aritst:ie (raarami), artist:teshima nari, artist:Mx2J::, 1::artist:sparrowl, artist:yoneyama mai, artist:hiro (dismaless)::, 0.7::artist:nonco, artist:sohn woohyoung::, 0.8::artist:inoue kiyoshirou, artist:mika pikazo, artist:john kafka, artist:lonklink::, 1::artist:sarcophage, artist:chomoran:: year 2026, year 2025, year 2024, 1::no text::, -1::flat color::, -1::text::, -2::shiny skin::, -3::artist collaboration, simple illustration::, detailed skin texture, incredibly absurdres, novel illustration, best illustration, photorealistic, detailed shading, amazing quality, anime coloring, expert shading, very aesthetic, high detailed, pastel colors, best quality, masterpiece, glossy skin, year 2026, year 2025, year 2024, highres",
    "k": "448786526b",
-   "kinds": []
+   "kinds": [],
+   "scale": 5.5
   },
   {
    "id": "umwys5tp3",
@@ -2750,7 +2758,8 @@ window.LIB = {
    "house": false,
    "tags": "1.5::solo artist::, -7::artist collaboration::, 1.4::artist:wada arco::, 1.4::healthyman::, 0.4::freng::, 0.9::teshima nari::, 0.6::ebora::, 0.4::ryuuforkaf::, 0.5::ie_(raarami)::, 1.1::imamura ryou::, -4::flat color ::, -2.2::monochrome::, meta:novel era, year 2026, 1.5::hard-opacity jaggy thin lines::, 2::black line::, -0.5::tired eyes::, -0.5::Half-closed eyes::, 2::sharp facial features::, Handwritten, 3d, subsurface scattering, depthness, 0.2::Detail shading::, visual novel cg, natural, sharp focus, incredibly absurdres, very aesthetic, highres, masterpiece, best quality, amazing quality, -1.5::simple illustration ::, 3::high complexity::, 2::Ultra complexity::, best illustration, novel illustration, -1::censored ::",
    "k": "dcf8c486b8",
-   "kinds": []
+   "kinds": [],
+   "scale": 7
   },
   {
    "id": "umwys6bsg",
@@ -2760,7 +2769,8 @@ window.LIB = {
    "house": false,
    "tags": "year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::0.3::3d::0.4::flim grain::2d, 0.8::artist:yoneyama mai::0.7::artist:ciloranko::0.5::artist:doremi (doremi4704):: depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration:: -1::simple illustration::",
    "k": "0122b9b4ab",
-   "kinds": []
+   "kinds": [],
+   "scale": 6
   },
   {
    "id": "umwys7onk",
@@ -2770,7 +2780,8 @@ window.LIB = {
    "house": false,
    "tags": "medium complexity, -6.0::artist collaboration::, 1.25::redrawn ::, 1.4:: detailed anatomy::, -0.7::painterly::, -1.0::anime coloring::, artist:hungry clicker, artist:dgkamikaze, artist:taotao, 1.1::artist:yunsang::, 1.2::artist:inoue kiyoshirou::, 0.65::artist:nvl::, 0.8::artist:hizuki akira::, 0.6::artist:ikuchan kaoru, artist:ebora::, 0.3::artist:jonpei::, year 2026, year 2025",
    "k": "7116f51136",
-   "kinds": []
+   "kinds": [],
+   "scale": 7
   },
   {
    "id": "umwysbjri",
@@ -2780,7 +2791,8 @@ window.LIB = {
    "house": false,
    "tags": "1.95::horikoshi kouhei::, 0.05::artist:shexyo::, 0.5::artist:inoue_kiyoshirou::, 0.75::artist:anteiru:: 1::artist:gogalking ::, 1.15::artist:haze_(7h4ze) ::, 1.2::artist:mx2j::, 1.5::artist:yoneyama mai::, 0.75::artist:pigeon666, :: 0.5::artist:yesman_(cvbnyesman) ::, 0.5::artist:hintobento::, 0.3::artist:takeda hiromitsu::, 0.15::artist:nyantcha::, year 2024, year 2025, year 2026, 0.2::high complexity::,1.5::background with high complexity ::, 1::Digital illustration::, best quality, amazing quality, very aesthetic, 1::very aesthetic::, 1.5::abusdres::, 1.5:: best illustration ::, 3::masterpiece::, -1::simple illustration::, -1::artist collaboration::, 0.8::cel shading::, 0.3::low saturation ::, 1::Soft colors::",
    "k": "69798e5f3f",
-   "kinds": []
+   "kinds": [],
+   "scale": 6
   },
   {
    "id": "umwyse0mk",
@@ -2813,7 +2825,8 @@ window.LIB = {
    "house": false,
    "tags": "<artist> 0.8::artist:parsley-f::, 0.5::artist:hiten_(hitenkei)::, 0.6::artist:fuzichoco::, 1.3::artist:ciloranko:: </artist>, <style> year 2025, year 2026, fine fabric emphasis, detailed background, ultra-detailed, very aesthetic, masterpiece, no text </style>",
    "k": "0b0a04abc1",
-   "kinds": []
+   "kinds": [],
+   "scale": 4
   },
   {
    "id": "umwzty23z",
@@ -2845,7 +2858,8 @@ window.LIB = {
    "k": "f2f45c1c4c",
    "kinds": [
     "Семи-риал"
-   ]
+   ],
+   "scale": 4
   },
   {
    "id": "umwzu0q6g",
@@ -2855,7 +2869,8 @@ window.LIB = {
    "house": false,
    "tags": "1::artist:ushikani kassen ::, 0.8::artist:yumesaki eden ::, 0.7::artist:geulimykun (skbyunea413) ::, 0.8::artist:seoyong ::, 0.5::artist:kunaboto ::, 0.5::artist:healthyman ::, 0.8::artist:wagashi (dagashiya) ::, 0.3::artist:nyantcha ::, 0.4::artist:ie (raarami) ::, 0.6::artist:kafun ::, 0.7::artist:poper (arin sel) ::, 0.8::artist:ebora ::, 0.9::artist:toma (toma50) ::, 1::artist:takano suzu ::, -2::simple illustration ::, -3::artist collaboration ::, -2::official style, official art :: year 2026, year 2025, highres, very aesthetic, best quality, amazing quality, incredibly absurdres, best illustration",
    "k": "f261abd1c2",
-   "kinds": []
+   "kinds": [],
+   "scale": 7
   },
   {
    "id": "umwzu1jpz",
@@ -2865,7 +2880,8 @@ window.LIB = {
    "house": false,
    "tags": "0.05::artist:shexyo::, 0.5::artist:inoue_kiyoshirou::, 0.75::artist:anteiru:: 1::artist:gogalking ::, 1.15::artist:haze_(7h4ze) ::, 1.2::artist:mx2j::, 1.5::artist:yoneyama mai::, 0.75::artist:pigeon666, :: 0.5::artist:yesman_(cvbnyesman) ::, 0.5::artist:hintobento::, 0.3::artist:takeda hiromitsu::, 0.15::artist:nyantcha::,year 2026, year 2025, oiled, shiny skin, deep skin, lustrous skin, 1.3::clear lines, black outlines, anime coloring:: -3::simple illustration::, -3::multiple images ::, -3::monochrome, greyscale:: -2::flat color::, -2::blurry:: -2.0::censored::, 1.25::highres, best quality::, very aesthetic, masterpiece, absurdres, best illustration, novel illustration",
    "k": "04175f8b49",
-   "kinds": []
+   "kinds": [],
+   "scale": 4
   },
   {
    "id": "umwzu26rg",
@@ -2875,7 +2891,8 @@ window.LIB = {
    "house": false,
    "tags": "1.19::artist:gogalking ::, 0.5::artist:nonco ::, 0.3::artist:tenchisouha ::, 0.8::artist:baffu ::, 0.83::artist:misaka 12003-gou::, 0.6::artist:mika pikazo ::, 0.6::artist:ratatatat74 ::, 0.55::freng ::,0.2:: ie (raarami)::, 0.5::tianliang_duohe_fangdongye::, 0.5::kidmo::, 2::dim lighting, :: ::blender (medium)::, colorful, detailed eyes, 2::thick lineart::, 1.2:: shiny skin, defined shadows, deep shadows::, 1.8::strong light-shadow contrast:: , 4::high detail ::,-4:: flat color, ::, -3::simple illustration, monochrome, wet, simple back ground::, , -1::no lineart, neon::, -4::abs::, 0.1::artist collaboration::,1.5::Masterpiece, very aesthetic, best quality:: , year 2026, year 2025",
    "k": "08baeef3f1",
-   "kinds": []
+   "kinds": [],
+   "scale": 6.5
   },
   {
    "id": "umwzu330c",
@@ -2885,7 +2902,8 @@ window.LIB = {
    "house": false,
    "tags": "0.7::artist:sushispin::, 0.8::artist:Yknsugar,:: 1.2::artist_pigeon666,:: 1.2::artist:le_(szs0k)::, 0.5::artist:narue::, 0.2::artist:takeshima eku::, 0.4::artist:ratatatat74, 1.3::artist:masha::, 1.2::artist:patzzi,:: ixy, 1.5::masterpiece, shiny skin, soft anatomy::, 1.6::artist:freng::, 0.7::artist:rifleman1130,:: 0.5::artist:arktic::, 0.3::artist:desert_(deserteagle0321)::,0.2::artist:clov3r::, intricate iris details, aesthetic detailed eyes, aesthetic detailed eyelashes, cinematic lighting, warm lighting, volumetric light, full clothes, very aesthetic, masterpiece, no text, color theme, 0.15::pastel colors::, 2::hue shifting, shifted color palette::, very aesthetic glowing light, vivid cerulean colors, dreamy and ethereal japanese atmosphere, {{year 2025, year 2026}}, -1::artist collaboration ::, 0.5::sharp highlight ::, 0.7::humid skin ::, 0.9::detailed skin texture ::,vivid colors, glossy skin, high contrast, glistening skin, soft colors, dynamic lighting, soft shadows, best illumination, best shadow, year 2025, best quality, amazing quality, highly detailed, very aesthetic, highres, absurdres, 8k image, 8k wallpaper, -1::high saturation ::, -1::production art ::, -1::reference sheet ::, -1::blurry ::, glossy skin, oil skin, sharp focus",
    "k": "fa6a4f55bf",
-   "kinds": []
+   "kinds": [],
+   "scale": 4.8
   },
   {
    "id": "umwzu48t0",
@@ -2895,7 +2913,8 @@ window.LIB = {
    "house": false,
    "tags": "0.8::artist:au (d elete) ::, 0.9::artist:wlop::, 1.5::artist:projecttiger ::, 0.8::artist:ask (askzy) ::, 1.3::artist:ramanda ::, 1.3::artist:kurono mitsuki ::, 0.8::artist:fov ps ::, 1.8::artist:mx2j ::, 0.9::artist:nama udon ::, 3::year 2025, year 2024, ::, ,-1.5::censored::, -2::bad anatomy::, -1::depth of field, blurry, x-ray::, 1::locatio ::, highres, 8k, absurdres, best quality, absurdly detailed composition, masterpiece, ::,3::very aesthetic ::, -6::artist collaboration ::, solo artist ::, -2::simple illustration, multiple viewes::, -1::monochrome, greyscale, jaggy lines ::",
    "k": "29d2ea3a80",
-   "kinds": []
+   "kinds": [],
+   "scale": 7
   },
   {
    "id": "umwzu4xlf",
@@ -2907,7 +2926,8 @@ window.LIB = {
    "k": "8cb505dd54",
    "kinds": [
     "Семи-риал"
-   ]
+   ],
+   "scale": 7
   },
   {
    "id": "umx0nptcm",
