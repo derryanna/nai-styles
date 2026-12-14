@@ -3019,11 +3019,12 @@ window.LIB = {
    "house": false,
    "tags": "0.5::artist:daimaou ruaeru::,1.7::artist:suzumi_(ccroquette)::,0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras",
    "k": "b01319da03",
-   "kinds": []
+   "kinds": [],
+   "scale": 7
   },
   {
    "id": "umxnij1rx",
-   "name": "soft warm bright, BOLD-TIGER 2",
+   "name": "неудачный лысый",
    "model": "any",
    "drawn": "v5",
    "house": false,
