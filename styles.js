@@ -2741,6 +2741,17 @@ window.LIB = {
    "scale": 6
   },
   {
+   "id": "umxnga3bx",
+   "name": "Yoneyama · anime cinema · без тегов",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "fa2ed43792",
+   "kinds": [],
+   "scale": 6
+  },
+  {
    "id": "umwys4umi",
    "name": "Solipsist · realistic CG",
    "model": "v5",
@@ -2768,7 +2779,7 @@ window.LIB = {
    "model": "v5",
    "drawn": "v5",
    "house": false,
-   "tags": "year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::0.3::3d::0.4::flim grain::2d, 0.8::artist:yoneyama mai::0.7::artist:ciloranko::0.5::artist:doremi (doremi4704):: depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration:: -1::simple illustration::",
+   "tags": "year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, 0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::",
    "k": "0122b9b4ab",
    "kinds": [],
    "scale": 6
