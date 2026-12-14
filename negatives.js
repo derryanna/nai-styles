@@ -82,7 +82,7 @@ window.NEG = {
   },
   {
    "id": "nmwys4umj",
-   "name": "К стилю «хз2»",
+   "name": "К стилю «Solipsist · realistic CG»",
    "styles": [
     "umwys4umi"
    ],
@@ -90,7 +90,7 @@ window.NEG = {
   },
   {
    "id": "nmwys5tp4",
-   "name": "К стилю «хз3»",
+   "name": "К стилю «Wada Arco · sharp VN»",
    "styles": [
     "umwys5tp3"
    ],
@@ -106,7 +106,7 @@ window.NEG = {
   },
   {
    "id": "nmwys7onl",
-   "name": "К стилю «хз5 (напомнил баобей)»",
+   "name": "К стилю «Hungry Clicker · anatomy»",
    "styles": [
     "umwys7onk"
    ],
@@ -114,7 +114,7 @@ window.NEG = {
   },
   {
    "id": "nmwysbjrj",
-   "name": "К стилю «крутой оч»",
+   "name": "К стилю «Horikoshi · soft cel»",
    "styles": [
     "umwysbjri"
    ],
