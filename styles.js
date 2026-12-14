@@ -2977,8 +2977,8 @@ window.LIB = {
    "model": "any",
    "drawn": "v5",
    "house": false,
-   "tags": "0.9:🧑‍🎨qing yan xia::, 0.8:🧑‍🎨bijian de linghun::, 0.7:🧑‍🎨mulihaohao::, 0.6:🧑‍🎨sukly::, 0.5:🧑‍🎨east 100::, 1.2::sketchy lineart::, variable line width, loose lineart, 1.2::ink wash::, brush strokes, watercolor, blotchy, 0.9::desaturated::, soft colors, muted colors, 0.8::spot color::, gold speckles, white background, fading edges, unfinished edges, 1.3::detailed face, beautiful face::, refined face, 1.2::gentle eyes, soft gaze::, detailed eyes, light eyes, relaxed eyelids, pale skin, detailed hair, very aesthetic, masterpiece, best quality, year 2025",
-   "k": "e26b24ac5f",
+   "tags": "0.9::artist:qing yan xia::, 0.8::artist:bijian de linghun::, 0.7::artist:mulihaohao::, 0.6::artist:sukly::, 0.5::artist:east 100::, 1.2::sketchy lineart::, variable line width, loose lineart, 1.2::ink wash::, brush strokes, watercolor, blotchy, 0.9::desaturated::, soft colors, muted colors, 0.8::spot color::, gold speckles, white background, fading edges, unfinished edges, 1.3::detailed face, beautiful face::, refined face, 1.2::gentle eyes, soft gaze::, detailed eyes, light eyes, relaxed eyelids, pale skin, detailed hair, very aesthetic, masterpiece, best quality, year 2025",
+   "k": "d523c8a885",
    "kinds": []
   },
   {
@@ -2997,8 +2997,8 @@ window.LIB = {
    "model": "any",
    "drawn": "v5",
    "house": false,
-   "tags": "1.25:🧑‍🎨1o8k::, 1.15::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, muted colors, low contrast, desaturated palette, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting",
-   "k": "f18d20fa91",
+   "tags": "1.25::artist:1o8k::, 1.15::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, muted colors, low contrast, desaturated palette, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting",
+   "k": "c8abc6681e",
    "kinds": []
   },
   {
@@ -3027,8 +3027,8 @@ window.LIB = {
    "model": "any",
    "drawn": "v5",
    "house": false,
-   "tags": "0.5:🧑‍🎨daimaou ruaeru::,1.7:🧑‍🎨suzumi_(ccroquette)::,0.2:🧑‍🎨n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2:🧑‍🎨faxparduo::, 0.8:🧑‍🎨aransmind::, artist:angrymiloras",
-   "k": "93f97378c7",
+   "tags": "0.5::artist:daimaou ruaeru::,1.7::artist:suzumi_(ccroquette)::,0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras",
+   "k": "b01319da03",
    "kinds": [],
    "scale": 7
   }
