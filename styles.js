@@ -3020,6 +3020,17 @@ window.LIB = {
    "tags": "0.5::artist:daimaou ruaeru::,1.7::artist:suzumi_(ccroquette)::,0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras",
    "k": "b01319da03",
    "kinds": []
+  },
+  {
+   "id": "umxnij1rx",
+   "name": "soft warm bright, BOLD-TIGER 2",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.5:🧑‍🎨daimaou ruaeru::,1.7:🧑‍🎨suzumi_(ccroquette)::,0.2:🧑‍🎨n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2:🧑‍🎨faxparduo::, 0.8:🧑‍🎨aransmind::, artist:angrymiloras",
+   "k": "93f97378c7",
+   "kinds": [],
+   "scale": 7
   }
  ]
 };
