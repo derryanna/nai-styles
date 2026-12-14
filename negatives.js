@@ -73,9 +73,10 @@ window.NEG = {
   },
   {
    "id": "nmwys46d7",
-   "name": "К стилю «хз1»",
+   "name": "К стилю «Yoneyama · anime cinema»",
    "styles": [
-    "umwys46d6"
+    "umwys46d6",
+    "umxnga3bx"
    ],
    "text": "worst quality, bad quality, very displeasing, displeasing, lowres, error, artistic error, bad, bad anatomy, bad perspective, bad proportions, bad aspect ratio, bad face, bad teeth, bad neck, bad arm, bad hands, bad ass, bad leg, bad feet, bad reflection, bad shadow, bad link, bad source, fewer, fewer digits, extra, extra faces, extra eyes, extra eyebrows, extra mouth, extra tongue, extra teeth, extra ears, extra breasts, extra arms, extra hands, extra legs, extra digits, missing, missing limb, missing eye, missing tooth, missing ear, missing finger, wrong, wrong hand, wrong feet, mismatched pupils, mutation, deformed, disfigured, unfinished, jpeg artifacts, watermark, scan, scan artifacts, signature, artist name, username, artist logo, logo, pov, official art, official style, artist:bb (baalbuddy), artist:bkub, artist:gaoo (frpjx283), artist:milkpanda, artist:nameo (judgemasterkou), artist:yuno3853, ai-generated"
   },
@@ -97,7 +98,7 @@ window.NEG = {
   },
   {
    "id": "nmwys6bsh",
-   "name": "К стилю «хз4»",
+   "name": "К стилю «Yoneyama · screenshot»",
    "styles": [
     "umwys6bsg"
    ],
