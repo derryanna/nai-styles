@@ -24,6 +24,9 @@
   .card img { width: 100%; aspect-ratio: 832 / 1216; object-fit: cover; display: block; cursor: zoom-in; background: #111; }
   .body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 8px; }
   .name { font-weight: 600; }
+  .namerow { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; }
+  .cfg { flex: none; font-size: 13px; font-weight: 700; padding: 2px 9px; border-radius: 999px; background: var(--accent);
+    color: #17131d; white-space: nowrap; }
   .tagsrow { display: flex; gap: 6px; flex-wrap: wrap; }
   .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--dim); }
   .badge.house { border-color: var(--accent); color: var(--accent); }
@@ -191,16 +194,19 @@
     img.onclick = function () { zoom.firstChild.src = img.src; zoom.classList.add('on'); };
     c.appendChild(img);
     var b = el('div', 'body');
-    b.appendChild(el('div', 'name', s.name));
+    var cfg = s.scale ? 'CFG ' + String(s.scale).replace('.', ',') : '';
+    var nr = el('div', 'namerow');
+    nr.appendChild(el('div', 'name', s.name));
+    if (cfg) {
+      var sc = el('span', 'cfg', cfg);
+      sc.title = 'С этим CFG (Prompt Guidance) стиль рисует лучше всего. Bottan ставит его сам.';
+      nr.appendChild(sc);
+    }
+    b.appendChild(nr);
     var row = el('div', 'tagsrow');
     row.appendChild(el('span', 'badge', MODEL_LABEL[s.model] || s.model));
     if (s.model === 'any' && s.drawn) row.appendChild(el('span', 'badge', 'превью на ' + (MODEL_LABEL[s.drawn] || s.drawn)));
     if (s.house) row.appendChild(el('span', 'badge house', 'по умолчанию'));
-    if (s.scale) {
-      var sc = el('span', 'badge', 'скейл ' + String(s.scale).replace('.', ','));
-      sc.title = 'Рекомендованный скейл (Prompt Guidance). Bottan рисует этот стиль с ним.';
-      row.appendChild(sc);
-    }
     (s.kinds || []).forEach(function (kd) {
       var kb = el('span', 'badge kind', kd);
       kb.title = 'Показать только «' + kd + '»';
@@ -231,6 +237,12 @@
     b2.onclick = function () { copy(b2, s.tags); };
     btns.appendChild(b1);
     btns.appendChild(b2);
+    if (cfg) {
+      var b4 = el('button', 'act', 'Теги + CFG');
+      b4.title = 'Скопировать теги стиля и строку с его CFG';
+      b4.onclick = function () { copy(b4, s.tags + '\n' + cfg); };
+      btns.appendChild(b4);
+    }
     if (NEG_OF[s.id]) {
       var b3 = el('a', 'act', 'Негатив →');
       b3.title = 'Негатив, который идёт в паре с этим стилем';
