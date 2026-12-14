@@ -196,6 +196,11 @@
     row.appendChild(el('span', 'badge', MODEL_LABEL[s.model] || s.model));
     if (s.model === 'any' && s.drawn) row.appendChild(el('span', 'badge', 'превью на ' + (MODEL_LABEL[s.drawn] || s.drawn)));
     if (s.house) row.appendChild(el('span', 'badge house', 'по умолчанию'));
+    if (s.scale) {
+      var sc = el('span', 'badge', 'скейл ' + String(s.scale).replace('.', ','));
+      sc.title = 'Рекомендованный скейл (Prompt Guidance). Bottan рисует этот стиль с ним.';
+      row.appendChild(sc);
+    }
     (s.kinds || []).forEach(function (kd) {
       var kb = el('span', 'badge kind', kd);
       kb.title = 'Показать только «' + kd + '»';
