@@ -3000,6 +3000,16 @@ window.LIB = {
    "tags": "1.25:🧑‍🎨1o8k::, 1.15::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, muted colors, low contrast, desaturated palette, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting",
    "k": "f18d20fa91",
    "kinds": []
+  },
+  {
+   "id": "umxngpx1f",
+   "name": "Stolen for Mummy Troll",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.77::gachiakuta::, 1.3::mogutofuoes::, 0.83::hanoyuta::",
+   "k": "7152f5b98c",
+   "kinds": []
   }
  ]
 };
