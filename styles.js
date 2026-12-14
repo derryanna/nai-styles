@@ -3032,6 +3032,49 @@ window.LIB = {
    "k": "b01319da03",
    "kinds": [],
    "scale": 7
+  },
+  {
+   "id": "umxnkx5jl",
+   "name": "Tiger mesh 1 · свой + глаза",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 0.9::artist:suzumi_(ccroquette)::, 0.6::artist:faxparduo::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, 1.2::dark, high contrast, chiaroscuro::, rim lighting, deep shadows, dramatic lighting, rich colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "df01ab7505",
+   "kinds": []
+  },
+  {
+   "id": "umxnkx5p7",
+   "name": "Tiger mesh 2 · пополам",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:1o8k::, 1.3::artist:suzumi_(ccroquette)::, 0.9::artist:faxparduo::, 0.6::artist:aransmind::, 0.5::sasha khmel::, 0.5::en (e898n) ::, 0.5::teeniika::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, 1.2::dark, high contrast, chiaroscuro::, rim lighting, deep shadows, dramatic lighting, rich colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "ec277aa5ec",
+   "kinds": [],
+   "scale": 6
+  },
+  {
+   "id": "umxnkx5t1",
+   "name": "Tiger mesh 3 · свой + весь тигр",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 0.4::artist:daimaou ruaeru::, 1.2::artist:suzumi_(ccroquette)::, 0.8::artist:faxparduo::, 0.5::artist:aransmind::, 0.6::artist:dang0 23::, 0.6::artist:angrymiloras::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, 1.2::dark, high contrast, chiaroscuro::, rim lighting, deep shadows, dramatic lighting, rich colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
+   "k": "75a3587fd1",
+   "kinds": [],
+   "scale": 6
+  },
+  {
+   "id": "umxnkx5wp",
+   "name": "Tiger mesh 4 · тигр + мазки",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.5::artist:daimaou ruaeru::, 1.7::artist:suzumi_(ccroquette)::, 0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras, 0.8::artist:1o8k::, 0.5::sasha khmel::, 1.1::painterly, colored lineart, flat brush strokes, matte texture::, loose painterly brushwork on clothing and hair",
+   "k": "3e3f7f62a0",
+   "kinds": [],
+   "scale": 7
   }
  ]
 };
