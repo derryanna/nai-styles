@@ -3010,6 +3010,16 @@ window.LIB = {
    "tags": "0.77::gachiakuta::, 1.3::mogutofuoes::, 0.83::hanoyuta::",
    "k": "7152f5b98c",
    "kinds": []
+  },
+  {
+   "id": "umxni81ph",
+   "name": "soft warm bright, BOLD-TIGER",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.5::artist:daimaou ruaeru::,1.7::artist:suzumi_(ccroquette)::,0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras",
+   "k": "b01319da03",
+   "kinds": []
   }
  ]
 };
