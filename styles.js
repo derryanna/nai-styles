@@ -3075,6 +3075,179 @@ window.LIB = {
    "k": "3e3f7f62a0",
    "kinds": [],
    "scale": 7
+  },
+  {
+   "id": "umxq5dnuf",
+   "name": "Манхва, тушь и бежевая бумага",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "masterpiece, best quality, highly detailed, 0.6::dang0_23 ::, 0.8::bojiu_xiao::, 0.7::109ddong::, 1.5::zeebythesea::, 1.8::al_(ahr)::, muksal, yu_yu_huadiao, 2::manhwa, flat color, clean lineart, thick lineart, aegyo sal::, sharp focus, handsome, soft lighting, soft shading, subtle lighting, shadows",
+   "k": "81271eae8a",
+   "kinds": [
+    "Манхва"
+   ]
+  },
+  {
+   "id": "umxq5do07",
+   "name": "Game CG, тёплый закат",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.85::artist:ciloranko::, 0.55::artist:ask (askzy)::, 0.35::artist:ranf::, game cg",
+   "k": "ae47363f34",
+   "kinds": []
+  },
+  {
+   "id": "umxq5do3y",
+   "name": "Яркая живопись, сиреневый вечер",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:reoen::, 0.55::artist:ask (askzy)::, 0.35::artist:ciloranko::, colorful, painterly, detailed eyes",
+   "k": "a766d83c94",
+   "kinds": [
+    "Арт"
+   ]
+  },
+  {
+   "id": "umxq5do7v",
+   "name": "Акварель, бледный рассвет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:chihiro howe::, 0.45::artist:hiten (hitenkei)::, traditional media, watercolor (medium), pale color",
+   "k": "7140b02528",
+   "kinds": [
+    "Пастель"
+   ]
+  },
+  {
+   "id": "umxq5dobx",
+   "name": "Game CG, мягкий свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:ask (askzy)::, 0.5::artist:ciloranko::, game cg, detailed eyes",
+   "k": "14d23516d4",
+   "kinds": []
+  },
+  {
+   "id": "umxq5dofq",
+   "name": "Полуреализм, боковой свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::lart_art1 ::, 1.6::zero_q_0q::, 0.7::etceteraart::, 1.3::dang0_23 ::, 0.9::lesly_oh::, 0.5::sasha_khmel::, masterpiece, best quality, very aesthetic, absurdres, highly detailed, sharp focus, realistic, highres_quality, ultra_detail, sidelighting, volumetric_shadow, chiaroscuro, photorealistic_background, depth_of_field",
+   "k": "b45a45bbe1",
+   "kinds": [
+    "Семи-риал"
+   ]
+  },
+  {
+   "id": "umxq5dojq",
+   "name": "Персиковая линия, контур",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "ordernumber069",
+   "k": "aa032ddfc5",
+   "kinds": [
+    "Линия"
+   ]
+  },
+  {
+   "id": "umxq5dono",
+   "name": "Плотный покрас, золотой час",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "nanana184555",
+   "k": "4094414ffb",
+   "kinds": []
+  },
+  {
+   "id": "umxq5dori",
+   "name": "Гладкий покрас, тёплый вечер",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:amandasu",
+   "k": "110fdec31e",
+   "kinds": []
+  },
+  {
+   "id": "umxq5dova",
+   "name": "Розовое аниме, чистая линия",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "bochishiraita",
+   "k": "2bc82f5738",
+   "kinds": [
+    "Аниме",
+    "Линия"
+   ]
+  },
+  {
+   "id": "umxq5dozb",
+   "name": "Мягкое аниме, тёплый покрас",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "baoshi xiao niao",
+   "k": "43041c9aed",
+   "kinds": [
+    "Аниме"
+   ]
+  },
+  {
+   "id": "umxq5dp37",
+   "name": "Лёгкая линия, прохладный вечер",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:gyou chin",
+   "k": "5b9dd4057a",
+   "kinds": [
+    "Линия"
+   ]
+  },
+  {
+   "id": "umxq5dp78",
+   "name": "Комикс, оранжевый закат",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:lic 617",
+   "k": "09fa64ca8e",
+   "kinds": [
+    "Мульт"
+   ]
+  },
+  {
+   "id": "umxq5dpbc",
+   "name": "Скетч, резкие тени",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:lihayato",
+   "k": "2d8d7949ad",
+   "kinds": [
+    "Линия"
+   ]
+  },
+  {
+   "id": "umxq5dpfc",
+   "name": "Живопись, дымчатый закат",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.6::obj Shep::, 0.5::rella::, 0.4::kagoya1219 ::, 0.7::96yottea::, 0.8::aoma xuanzexuexi::, 0.5::vlfdus 0 ::, 0.8::kuby_hq::, 0.8::nocetus::, 2.0::cinematic filter::, 1.0::zero_q_0q::, year 2026, 0.5::teeniika::, 0.9::dang0_23 ::, 0.3::sanbonzakura::, 0.5::umikochannart::, bang dacy, 0.7::blackbox::, bebseo",
+   "k": "0258bb54b0",
+   "kinds": [
+    "Арт"
+   ]
   }
  ]
 };
