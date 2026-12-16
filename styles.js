@@ -3123,7 +3123,7 @@ window.LIB = {
    "k": "b01319da03",
    "kinds": [],
    "scale": 7,
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxnkx5jl",
@@ -3183,7 +3183,7 @@ window.LIB = {
    "kinds": [
     "Манхва"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5do07",
@@ -3194,7 +3194,7 @@ window.LIB = {
    "tags": "0.85::artist:ciloranko::, 0.55::artist:ask (askzy)::, 0.35::artist:ranf::, game cg",
    "k": "ae47363f34",
    "kinds": [],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5do3y",
@@ -3207,7 +3207,7 @@ window.LIB = {
    "kinds": [
     "Арт"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5do7v",
@@ -3220,7 +3220,7 @@ window.LIB = {
    "kinds": [
     "Пастель"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dobx",
@@ -3231,7 +3231,7 @@ window.LIB = {
    "tags": "0.8::artist:ask (askzy)::, 0.5::artist:ciloranko::, game cg, detailed eyes",
    "k": "14d23516d4",
    "kinds": [],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dofq",
@@ -3244,7 +3244,7 @@ window.LIB = {
    "kinds": [
     "Семи-риал"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dojq",
@@ -3257,7 +3257,7 @@ window.LIB = {
    "kinds": [
     "Линия"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dono",
@@ -3268,7 +3268,7 @@ window.LIB = {
    "tags": "nanana184555",
    "k": "4094414ffb",
    "kinds": [],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dori",
@@ -3279,7 +3279,7 @@ window.LIB = {
    "tags": "artist:amandasu",
    "k": "110fdec31e",
    "kinds": [],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dova",
@@ -3293,7 +3293,7 @@ window.LIB = {
     "Аниме",
     "Линия"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dozb",
@@ -3306,7 +3306,7 @@ window.LIB = {
    "kinds": [
     "Аниме"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dp37",
@@ -3319,7 +3319,7 @@ window.LIB = {
    "kinds": [
     "Линия"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dp78",
@@ -3332,7 +3332,7 @@ window.LIB = {
    "kinds": [
     "Мульт"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dpbc",
@@ -3345,7 +3345,7 @@ window.LIB = {
    "kinds": [
     "Линия"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   },
   {
    "id": "umxq5dpfc",
@@ -3358,7 +3358,7 @@ window.LIB = {
    "kinds": [
     "Арт"
    ],
-   "by": "boldy"
+   "by": "лысинки"
   }
  ]
 };
