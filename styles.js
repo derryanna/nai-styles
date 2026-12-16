@@ -910,7 +910,8 @@ window.LIB = {
    "k": "2f396ef0ba",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s73",
@@ -2014,7 +2015,8 @@ window.LIB = {
    "k": "8a4243b5a4",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s162",
@@ -2026,7 +2028,8 @@ window.LIB = {
    "k": "b54556d1d5",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s163",
@@ -2038,7 +2041,8 @@ window.LIB = {
    "k": "b3feedf3b1",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s164",
@@ -2050,7 +2054,8 @@ window.LIB = {
    "k": "7065efc2e2",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s165",
@@ -2062,7 +2067,8 @@ window.LIB = {
    "k": "3d91c52e86",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s166",
@@ -2074,7 +2080,8 @@ window.LIB = {
    "k": "450c65ef7e",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s167",
@@ -2088,7 +2095,8 @@ window.LIB = {
     "Мульт",
     "Глянец",
     "Тёмный"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s168",
@@ -2100,7 +2108,8 @@ window.LIB = {
    "k": "e387203afb",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s169",
@@ -2110,7 +2119,8 @@ window.LIB = {
    "house": false,
    "tags": "0.85::sasha khmel::, 1.0::en (e898n) ::, 0.4::quilm::, 0.7::lart_art1 ::, 0.7::cuso4 suiwabutu ::, sanbonzakura, 0.5::zero_q_0q ::, 0.9::teeniika::, 0.8::artist:songjikyo ::, 0.5::artist:zhumojian ::, year 2026, masterpiece, best quality, very aesthetic, highly detailed, absurdres, highres, intricate details, crisp details, defined anatomy, 1.1::glossy hair highlights::, 1.0::soft skin shading::, 1.0::subtle blush::, 1.0::handsome people, realistic lips ::, detailed face, realistic eyes, 1.1::skin texture::, flyaway hairs, detailed hair strands, clear facial features, 1.3::cinematic filter::, clean coloring, sharp focus, 2::incredibly thick black outlines with digital static::, blurred edges, glitched sunset, the sky is made from jpeg artifacts, 0.75::stardust droplets::, 1.0::high contrast::, vivid saturated colors, 0.8::forced perspective::",
    "k": "eac19c431c",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s170",
@@ -2120,7 +2130,8 @@ window.LIB = {
    "house": false,
    "tags": "0.85::sasha khmel::, 1.0::en (e898n) ::, 0.4::quilm::, 0.7::lart_art1 ::, 0.7::cuso4 suiwabutu ::, sanbonzakura, 0.5::zero_q_0q ::, 0.9::teeniika::, 0.8::artist:songjikyo ::, 0.5::artist:zhumojian ::, year 2026, masterpiece, best quality, very aesthetic, highly detailed, absurdres, highres, intricate details, crisp details, defined anatomy, 1.1::glossy hair highlights::, 1.0::soft skin shading::, 1.0::subtle blush::, 1.0::handsome people, realistic lips ::, detailed face, realistic eyes, 1.1::skin texture::, flyaway hairs, detailed hair strands, clear facial features, 1.3::cinematic filter::, clean coloring, sharp focus, 1.2::blue theme::, ethereal, floating hair, long eyelashes, detailed eyes, lingering gaze, 0.8::sad soft eyes::, dramatic lighting, dark background, 0.8::hair focus::, -0.6::pink theme::",
    "k": "a5afdda832",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s171",
@@ -2130,7 +2141,8 @@ window.LIB = {
    "house": false,
    "tags": "0.85::sasha khmel::, 1.0::en (e898n) ::, 0.4::quilm::, 0.7::lart_art1 ::, 0.7::cuso4 suiwabutu ::, sanbonzakura, 0.5::zero_q_0q ::, 0.9::teeniika::, 0.8::artist:songjikyo ::, 0.5::artist:zhumojian ::, year 2026, masterpiece, best quality, very aesthetic, highly detailed, absurdres, highres, intricate details, crisp details, defined anatomy, 1.1::glossy hair highlights::, 1.0::soft skin shading::, 1.0::subtle blush::, 1.0::handsome people, realistic lips ::, detailed face, realistic eyes, 1.1::skin texture::, flyaway hairs, detailed hair strands, clear facial features, 1.3::cinematic filter::, clean coloring, sharp focus, 1.2::white outline::, sticker, 1.1::splatter background::, simple background, 0.8::purple theme::, 0.8::pink theme::, atmospheric perspective, 0.8::dynamic pose::",
    "k": "eb8ea80bdf",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s172",
@@ -2140,7 +2152,8 @@ window.LIB = {
    "house": false,
    "tags": "0.85::sasha khmel::, 1.0::en (e898n) ::, 0.4::quilm::, 0.7::lart_art1 ::, 0.7::cuso4 suiwabutu ::, sanbonzakura, 0.5::zero_q_0q ::, 0.9::teeniika::, 0.8::artist:songjikyo ::, 0.5::artist:zhumojian ::, year 2026, masterpiece, best quality, very aesthetic, highly detailed, absurdres, highres, intricate details, crisp details, defined anatomy, 1.1::glossy hair highlights::, 1.0::soft skin shading::, 1.0::subtle blush::, 1.0::handsome people, realistic lips ::, detailed face, realistic eyes, 1.1::skin texture::, flyaway hairs, detailed hair strands, clear facial features, 1.3::cinematic filter::, clean coloring, sharp focus, 0.7::blue::, 0.7::red::, 0.7::purple::, ballpen (medium), 3::anime pastel colour::, 2::thick black outline::, 1.3::detailed eyes::, blurred edges outlines with digital static, dynamic depth of field, 1.5::water droplets::",
    "k": "1a456aff82",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s173",
@@ -2150,7 +2163,8 @@ window.LIB = {
    "house": false,
    "tags": "0.85::sasha khmel::, 1.0::en (e898n) ::, 0.4::quilm::, 0.7::lart_art1 ::, 0.7::cuso4 suiwabutu ::, sanbonzakura, 0.5::zero_q_0q ::, 0.9::teeniika::, 0.8::artist:songjikyo ::, 0.5::artist:zhumojian ::, year 2026, masterpiece, best quality, very aesthetic, highly detailed, absurdres, highres, intricate details, crisp details, defined anatomy, 1.1::glossy hair highlights::, 1.0::soft skin shading::, 1.0::subtle blush::, 1.0::handsome people, realistic lips ::, detailed face, realistic eyes, 1.1::skin texture::, flyaway hairs, detailed hair strands, clear facial features, 1.3::cinematic filter::, clean coloring, sharp focus, ultra complexity, lithography, art nouveau, digital illustration, gradient shading, clear coloring, 1.0::high contrast::, soft painting, thin outlines, 0.7::muted colors::, 0.6::vintage::, 0.6::ornate frame::, -0.6::pink theme::",
    "k": "f4a2fe4f73",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s174",
@@ -2160,7 +2174,8 @@ window.LIB = {
    "house": false,
    "tags": "year 2026, masterpiece, best quality, very aesthetic, highly detailed, absurdres, highres, 2::incredibly thick black outlines with digital static::, blurred edges, glitched sunset, the sky is made from jpeg artifacts, 0.75::stardust droplets::, 1.0::high contrast::, vivid saturated colors, 0.8::forced perspective::",
    "k": "05d0662907",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s175",
@@ -2170,7 +2185,8 @@ window.LIB = {
    "house": false,
    "tags": "year 2026, masterpiece, best quality, very aesthetic, highly detailed, absurdres, highres, 1.2::white outline::, sticker, 1.1::splatter background::, simple background, 0.8::purple theme::, 0.8::pink theme::, atmospheric perspective, 0.8::dynamic pose::",
    "k": "59ba00866f",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s176",
@@ -2180,7 +2196,8 @@ window.LIB = {
    "house": false,
    "tags": "0.7::blue::, 0.7::red::, 0.7::purple::, ballpen (medium), 3::anime pastel colour::, 2::thick black outline::, 1.3::detailed eyes::, blurred edges outlines with digital static, dynamic depth of field, 1.5::water droplets::, 3::best quality, absurdres, very aesthetic, highres, ultra-detailed::, year 2026",
    "k": "d60b8d35bc",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s177",
@@ -2190,7 +2207,8 @@ window.LIB = {
    "house": false,
    "tags": "1.3::masterpiece, best quality, amazing quality, very aesthetic, ultra detailed, highres, absurdres::, year 2026, ultra complexity, lithography, art nouveau, digital illustration, gradient shading, clear coloring, high contrast, soft painting, thin outlines, 0.7::ornate frame::, 0.6::vintage::, 0.6::muted colors::",
    "k": "b7d92ca042",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s178",
@@ -2202,7 +2220,8 @@ window.LIB = {
    "k": "b4c69b6f37",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s179",
@@ -2214,7 +2233,8 @@ window.LIB = {
    "k": "6a88df5ac8",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s180",
@@ -2226,7 +2246,8 @@ window.LIB = {
    "k": "0629445db7",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s181",
@@ -2238,7 +2259,8 @@ window.LIB = {
    "k": "86c555949c",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s182",
@@ -2250,7 +2272,8 @@ window.LIB = {
    "k": "0f312b4c98",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s183",
@@ -2263,7 +2286,8 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s184",
@@ -2273,7 +2297,8 @@ window.LIB = {
    "house": false,
    "tags": "0.7::artist:chengongzi123 ::, 0.8::tsuta1218 ::, 0.6::artist:ratatatat74 ::, artist:lubya, 0.5::matofu::, year 2026, cute style, cold colours, pale colors, soft lighting, detailed eyes",
    "k": "190e3b7657",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s185",
@@ -2283,7 +2308,8 @@ window.LIB = {
    "house": false,
    "tags": "0.8::aquiboni::, 0.7::akechisu1 ::, 0.8::pururu ru6 ::, 0.6::itslopezz::, 0.5::wiistef::, 0.4::trym hinano::, year 2026, pastel colours, cute shadows, sharp_focus",
    "k": "b598502fbb",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s186",
@@ -2293,7 +2319,8 @@ window.LIB = {
    "house": false,
    "tags": "0.8::nyte tyde::, 1.0::xiaochunli::, 0.8::artist:izyumn::, 0.7::hbd_1025 ::, rii_abrego, 0.4::kohanyang::, year 2026, 2.0::no watermark::",
    "k": "69bf827dee",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s187",
@@ -2305,7 +2332,8 @@ window.LIB = {
    "k": "c1393619b6",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s188",
@@ -2318,7 +2346,8 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s189",
@@ -2332,7 +2361,8 @@ window.LIB = {
     "Манхва",
     "Арт",
     "Тёмный"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s190",
@@ -2345,7 +2375,8 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s191",
@@ -2358,7 +2389,8 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s192",
@@ -2372,7 +2404,8 @@ window.LIB = {
     "Манхва",
     "Арт",
     "Линия"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s193",
@@ -2385,7 +2418,8 @@ window.LIB = {
    "kinds": [
     "Аниме",
     "Тёмный"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s194",
@@ -2397,7 +2431,8 @@ window.LIB = {
    "k": "268588a874",
    "kinds": [
     "Аниме"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s195",
@@ -2409,7 +2444,8 @@ window.LIB = {
    "k": "e07963d45a",
    "kinds": [
     "Аниме"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s196",
@@ -2422,7 +2458,8 @@ window.LIB = {
    "kinds": [
     "Аниме",
     "Ретро"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s197",
@@ -2434,7 +2471,8 @@ window.LIB = {
    "k": "ccf3e310ed",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s198",
@@ -2446,7 +2484,8 @@ window.LIB = {
    "k": "49a42f457e",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s199",
@@ -2459,7 +2498,8 @@ window.LIB = {
    "kinds": [
     "Арт",
     "Пастель"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s200",
@@ -2471,7 +2511,8 @@ window.LIB = {
    "k": "eb467c4fbb",
    "kinds": [
     "Линия"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s201",
@@ -2483,7 +2524,8 @@ window.LIB = {
    "k": "85f3488b1c",
    "kinds": [
     "Тёмный"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s202",
@@ -2493,7 +2535,8 @@ window.LIB = {
    "house": false,
    "tags": "1.1::artist:1o8k::, 0.68::sasha khmel::, 0.8::en (e898n) ::, 0.32::quilm::, 0.56::lart_art1 ::, 0.56::cuso4 suiwabutu ::, sanbonzakura, 0.8::zero_q_0q ::, 0.72::teeniika::, 0.5::artist:nocetus::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, soft shading, subtle cel shading, 1.2::shiny skin, skin texture::, blush, backlighting, glowing light, warm colors, toned, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
    "k": "7e69b1f509",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s203",
@@ -2503,7 +2546,8 @@ window.LIB = {
    "house": false,
    "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, 1.2::blue theme, cool colors::, twilight, moonlight, muted colors, low contrast, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.2::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
    "k": "8f55805f4a",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "s204",
@@ -2516,7 +2560,8 @@ window.LIB = {
    "kinds": [
     "Мульт",
     "Линия"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "s205",
@@ -2528,7 +2573,8 @@ window.LIB = {
    "k": "ca64229b68",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "umwti2xai",
@@ -2538,7 +2584,8 @@ window.LIB = {
    "house": false,
    "tags": "0.9::pururu ru6 ::, 0.7::maegjuw::, 0.8::itslopezz::, year 2026, 0.8::wiistef::, iotaectoplasm, 0.6::dashingicecream::, steemyart, wickesdt, soft colours, sharp_focus",
    "k": "120fa166b1",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwxz8k8r",
@@ -2548,7 +2595,8 @@ window.LIB = {
    "house": false,
    "tags": "artist: dethmaid",
    "k": "8295435f88",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwxzyrv0",
@@ -2558,7 +2606,8 @@ window.LIB = {
    "house": false,
    "tags": "lemon89h, 0.5::artist:zero q 0q ::, year 2025, oekaki, -2::unfinished::, 1.7::artist:suzumi_(ccroquette)::, 0.2::artist:n_sol::, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist::east_100, artist:angrymiloras, sun glints",
    "k": "db2803d41c",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwy00x01",
@@ -2568,7 +2617,8 @@ window.LIB = {
    "house": false,
    "tags": "runa (nori31291404)",
    "k": "809af8e6f0",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwy07twr",
@@ -2578,7 +2628,8 @@ window.LIB = {
    "house": false,
    "tags": "artist:wickesdt",
    "k": "4861a04fe8",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwy0alv6",
@@ -2588,7 +2639,8 @@ window.LIB = {
    "house": false,
    "tags": "2::dynamic perspective, dynamic::, shushing",
    "k": "7a2d5ecbd9",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwyon54h",
@@ -2599,7 +2651,8 @@ window.LIB = {
    "tags": "2.0::pixel art, dithering ::, 1.0::aduare ::, 0.7::artist:Nia (0122) ::, 0.6::namako daibakuhatsu ::, 0.76::healthyman ::, 1.5::artist:ryuuforkaf ::, 1.4::artist:nao_(syn_eaa) ::, 1.1::2n5 ::, 0.8::artist:teshima_nari ::, 1.5::kezime ::, jaggy lines, realistic, -2::artist collaboration ::",
    "k": "b5533245b8",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "stiletto"
   },
   {
    "id": "umwyon55w",
@@ -2609,7 +2662,8 @@ window.LIB = {
    "house": false,
    "tags": "2::realistic background, high complexity, artist:gorgeous_mushroom, {artist:ask (askzy)}, artist:misaka12003, artist:remana, {artist:sohn woohyoung}::, year 2026, -2::yellowish, unnatural yellow, overexposed warm tones::",
    "k": "880c81f997",
-   "kinds": []
+   "kinds": [],
+   "by": "stiletto"
   },
   {
    "id": "umwyon57b",
@@ -2622,7 +2676,8 @@ window.LIB = {
    "kinds": [
     "Арт"
    ],
-   "scale": 7
+   "scale": 7,
+   "by": "stiletto"
   },
   {
    "id": "umwyovvgo",
@@ -2632,7 +2687,8 @@ window.LIB = {
    "house": false,
    "tags": "gomzi,[[[[deyui::,tianliang duohe fangdongye, wanke, 0.5::kaede (sayappa)::, [[ruzhai::, [[[[riichu]]]],tsukishiro yuki",
    "k": "545e794d8e",
-   "kinds": []
+   "kinds": [],
+   "by": "stiletto"
   },
   {
    "id": "umwyq9a8n",
@@ -2642,7 +2698,8 @@ window.LIB = {
    "house": false,
    "tags": "0.9::artist:toma (toma50)::, artist:iuui, 1.5::artist:92m::, 1.1::artist:ikeuchi tanuma::, 1.8::artist:mery (yangmalgage)::",
    "k": "32157c3faf",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwyqcqh5",
@@ -2654,7 +2711,8 @@ window.LIB = {
    "k": "d31ce0e9c1",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "umwyrs455",
@@ -2666,7 +2724,8 @@ window.LIB = {
    "k": "dbdfd12ae8",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "stiletto"
   },
   {
    "id": "umwyrwixu",
@@ -2677,7 +2736,8 @@ window.LIB = {
    "tags": "5::mimoza_(96mimo414)::,0.8::TheFlatfacadeds,shikisokuzeku76_::,tianliang_duohe_fangdongye,jacknife,yyb,0.7::omone_hokoma_agm:: HDR,通透画面,high dynamic range,-2::brightened::,-2::overexposure::, high complexity,high quality,best quality,-2::yellow themed,orange themed::,-2::sallow skin::,-2::warm colored::,-1::blue themed::,latest,newest,year 2026,year 2025",
    "k": "4ba8d86d04",
    "kinds": [],
-   "scale": 5.4
+   "scale": 5.4,
+   "by": "stiletto"
   },
   {
    "id": "umwyrxkq3",
@@ -2690,7 +2750,8 @@ window.LIB = {
    "kinds": [
     "Глянец"
    ],
-   "scale": 6
+   "scale": 6,
+   "by": "stiletto"
   },
   {
    "id": "umwys07q2",
@@ -2703,7 +2764,8 @@ window.LIB = {
    "kinds": [
     "Линия"
    ],
-   "scale": 5.7
+   "scale": 5.7,
+   "by": "stiletto"
   },
   {
    "id": "umwys0zvs",
@@ -2716,7 +2778,8 @@ window.LIB = {
    "kinds": [
     "Арт"
    ],
-   "scale": 4.8
+   "scale": 4.8,
+   "by": "stiletto"
   },
   {
    "id": "umwys1vww",
@@ -2727,7 +2790,8 @@ window.LIB = {
    "tags": "2.3::artist:lunch (lunchicken):: 1.2::artist:dal_li_0130 :: 0.4::artist:mochizuki kei::, 0.3::artist:quuni::, 1.5::artist:liduke::, 0.9::artist:krenz, :: 1.2::void_0 :: 0.2::artist:momisan,:: 1.4::artist:healthyman:: :: 1::artist:arl,:: 0.8::artist:akipeko, 1.2::artist:suzumi_(ccroquette)::, 0.9::artist:mgmg_1012 ::0.8::artist:zero_q_0q:: ,detailed eyes, year 2025, year 2026, soft shading, high quality, best quality, masterpiece, ultra-detailed, detailed shading, vibrant colors, natural shadows, atmospheric perspective, highres, color harmony, balanced contrast, smooth gradients, depth of field, subtle bloom, very aesthetic, -0.1::censored::, ,masterpiece, 4::line_clare, :: 3::tegaki,:: 2::vector trace, clear line::",
    "k": "6ddd8d03e4",
    "kinds": [],
-   "scale": 5.3
+   "scale": 5.3,
+   "by": "stiletto"
   },
   {
    "id": "umwys46d6",
@@ -2738,7 +2802,8 @@ window.LIB = {
    "tags": "<artist> 0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704):: </artist>, <style> year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text </style>",
    "k": "29a511bb89",
    "kinds": [],
-   "scale": 6
+   "scale": 6,
+   "by": "stiletto"
   },
   {
    "id": "umxnga3bx",
@@ -2749,7 +2814,8 @@ window.LIB = {
    "tags": "0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
    "k": "fa2ed43792",
    "kinds": [],
-   "scale": 6
+   "scale": 6,
+   "by": "stiletto"
   },
   {
    "id": "umwys4umi",
@@ -2760,7 +2826,8 @@ window.LIB = {
    "tags": "realistic, jaggy lines, abstract, 1.5::game cg, film grain, artist:solipsist, artist:croriin::, 1::aritst:ie (raarami), artist:teshima nari, artist:Mx2J::, 1::artist:sparrowl, artist:yoneyama mai, artist:hiro (dismaless)::, 0.7::artist:nonco, artist:sohn woohyoung::, 0.8::artist:inoue kiyoshirou, artist:mika pikazo, artist:john kafka, artist:lonklink::, 1::artist:sarcophage, artist:chomoran:: year 2026, year 2025, year 2024, 1::no text::, -1::flat color::, -1::text::, -2::shiny skin::, -3::artist collaboration, simple illustration::, detailed skin texture, incredibly absurdres, novel illustration, best illustration, photorealistic, detailed shading, amazing quality, anime coloring, expert shading, very aesthetic, high detailed, pastel colors, best quality, masterpiece, glossy skin, year 2026, year 2025, year 2024, highres",
    "k": "448786526b",
    "kinds": [],
-   "scale": 5.5
+   "scale": 5.5,
+   "by": "stiletto"
   },
   {
    "id": "umwys5tp3",
@@ -2771,7 +2838,8 @@ window.LIB = {
    "tags": "1.5::solo artist::, -7::artist collaboration::, 1.4::artist:wada arco::, 1.4::healthyman::, 0.4::freng::, 0.9::teshima nari::, 0.6::ebora::, 0.4::ryuuforkaf::, 0.5::ie_(raarami)::, 1.1::imamura ryou::, -4::flat color ::, -2.2::monochrome::, meta:novel era, year 2026, 1.5::hard-opacity jaggy thin lines::, 2::black line::, -0.5::tired eyes::, -0.5::Half-closed eyes::, 2::sharp facial features::, Handwritten, 3d, subsurface scattering, depthness, 0.2::Detail shading::, visual novel cg, natural, sharp focus, incredibly absurdres, very aesthetic, highres, masterpiece, best quality, amazing quality, -1.5::simple illustration ::, 3::high complexity::, 2::Ultra complexity::, best illustration, novel illustration, -1::censored ::",
    "k": "dcf8c486b8",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "stiletto"
   },
   {
    "id": "umwys6bsg",
@@ -2782,7 +2850,8 @@ window.LIB = {
    "tags": "year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, 0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::",
    "k": "0122b9b4ab",
    "kinds": [],
-   "scale": 6
+   "scale": 6,
+   "by": "stiletto"
   },
   {
    "id": "umwys7onk",
@@ -2793,7 +2862,8 @@ window.LIB = {
    "tags": "medium complexity, -6.0::artist collaboration::, 1.25::redrawn ::, 1.4:: detailed anatomy::, -0.7::painterly::, -1.0::anime coloring::, artist:hungry clicker, artist:dgkamikaze, artist:taotao, 1.1::artist:yunsang::, 1.2::artist:inoue kiyoshirou::, 0.65::artist:nvl::, 0.8::artist:hizuki akira::, 0.6::artist:ikuchan kaoru, artist:ebora::, 0.3::artist:jonpei::, year 2026, year 2025",
    "k": "7116f51136",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "stiletto"
   },
   {
    "id": "umwysbjri",
@@ -2804,7 +2874,8 @@ window.LIB = {
    "tags": "1.95::horikoshi kouhei::, 0.05::artist:shexyo::, 0.5::artist:inoue_kiyoshirou::, 0.75::artist:anteiru:: 1::artist:gogalking ::, 1.15::artist:haze_(7h4ze) ::, 1.2::artist:mx2j::, 1.5::artist:yoneyama mai::, 0.75::artist:pigeon666, :: 0.5::artist:yesman_(cvbnyesman) ::, 0.5::artist:hintobento::, 0.3::artist:takeda hiromitsu::, 0.15::artist:nyantcha::, year 2024, year 2025, year 2026, 0.2::high complexity::,1.5::background with high complexity ::, 1::Digital illustration::, best quality, amazing quality, very aesthetic, 1::very aesthetic::, 1.5::abusdres::, 1.5:: best illustration ::, 3::masterpiece::, -1::simple illustration::, -1::artist collaboration::, 0.8::cel shading::, 0.3::low saturation ::, 1::Soft colors::",
    "k": "69798e5f3f",
    "kinds": [],
-   "scale": 6
+   "scale": 6,
+   "by": "stiletto"
   },
   {
    "id": "umwyse0mk",
@@ -2814,7 +2885,8 @@ window.LIB = {
    "house": false,
    "tags": "0.8::artist:try(lsc))::, 0.6::artist:Ame (Uten Cancel)::, 0.5::artist:horikoshi kouhei::, 0.4::artist:gogalking::, 0.3::artist:meion::, 0.2::artist:reagan long::, 0.15::artist:mx2j::, year 2025, year 2026, newest, masterpiece, amazing quality, best quality, very aesthetic, highres, incredibly absurdres, flat color, fine details, cinematic lighting, 2::jaggy lines::, comic shading, -3::artist collaboration, monochrome::, -1::flat color::, no lineart, breasts apart::",
    "k": "e3006b5f24",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umwysmc63",
@@ -2827,7 +2899,8 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Тёмный"
-   ]
+   ],
+   "by": "Derry"
   },
   {
    "id": "umwztxa3x",
@@ -2838,7 +2911,8 @@ window.LIB = {
    "tags": "<artist> 0.8::artist:parsley-f::, 0.5::artist:hiten_(hitenkei)::, 0.6::artist:fuzichoco::, 1.3::artist:ciloranko:: </artist>, <style> year 2025, year 2026, fine fabric emphasis, detailed background, ultra-detailed, very aesthetic, masterpiece, no text </style>",
    "k": "0b0a04abc1",
    "kinds": [],
-   "scale": 4
+   "scale": 4,
+   "by": "stiletto"
   },
   {
    "id": "umwzty23z",
@@ -2848,7 +2922,8 @@ window.LIB = {
    "house": false,
    "tags": "<artist> 0.7::artist:krenz::, 0.8::artist:inoitoh::, 0.9::artist:bm94199 ::, 1::artist:yue (memento1113):: </artist>, <style> ultra complexity, high complexity, year 2025, ::high detail::, ::best quality, amazing quality, great quality::, newset, expert shading, best illustration, aesthetic, highres, -1::censored, unfinished::, -3::artist collaboration::, -1::simple illustration, bad illustration:: </style>",
    "k": "4542eb42eb",
-   "kinds": []
+   "kinds": [],
+   "by": "stiletto"
   },
   {
    "id": "umwztyxxl",
@@ -2858,7 +2933,8 @@ window.LIB = {
    "house": false,
    "tags": "1.5::yabuki_kentarou,::, 1.5::matanonki::, 0.5::artist:healthyman::, 0.7::hizuki akira ::, 0.3::freng, artist:blue gk::, 0.5::artist:quasarcake, 0.1::null (nyanpyoun) ::, 0.5::artist:doremi (doremi4704)::, 1::bm94199 :: , 0.8::wlop::, 1:: artist:nixeu::, year 2025, year 2024, -1:: flat color::, -3::artist collaboration::, -4:: blurry ::, -2::censored::, masterpiece, best quality, -1::muted color::,}}}}, 1::smooth gradients, detailed shading::, realistic skin texture, {best quality, amazing quality, very aesthetic, highres, incredibly absurdres}, -3.0::signature ::, -4::upscaled, blurry::, -6.0::artist collaboration ::",
    "k": "cbbef63736",
-   "kinds": []
+   "kinds": [],
+   "by": "stiletto"
   },
   {
    "id": "umwztztqt",
@@ -2871,7 +2947,8 @@ window.LIB = {
    "kinds": [
     "Семи-риал"
    ],
-   "scale": 4
+   "scale": 4,
+   "by": "stiletto"
   },
   {
    "id": "umwzu0q6g",
@@ -2882,7 +2959,8 @@ window.LIB = {
    "tags": "1::artist:ushikani kassen ::, 0.8::artist:yumesaki eden ::, 0.7::artist:geulimykun (skbyunea413) ::, 0.8::artist:seoyong ::, 0.5::artist:kunaboto ::, 0.5::artist:healthyman ::, 0.8::artist:wagashi (dagashiya) ::, 0.3::artist:nyantcha ::, 0.4::artist:ie (raarami) ::, 0.6::artist:kafun ::, 0.7::artist:poper (arin sel) ::, 0.8::artist:ebora ::, 0.9::artist:toma (toma50) ::, 1::artist:takano suzu ::, -2::simple illustration ::, -3::artist collaboration ::, -2::official style, official art :: year 2026, year 2025, highres, very aesthetic, best quality, amazing quality, incredibly absurdres, best illustration",
    "k": "f261abd1c2",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "stiletto"
   },
   {
    "id": "umwzu1jpz",
@@ -2893,7 +2971,8 @@ window.LIB = {
    "tags": "0.05::artist:shexyo::, 0.5::artist:inoue_kiyoshirou::, 0.75::artist:anteiru:: 1::artist:gogalking ::, 1.15::artist:haze_(7h4ze) ::, 1.2::artist:mx2j::, 1.5::artist:yoneyama mai::, 0.75::artist:pigeon666, :: 0.5::artist:yesman_(cvbnyesman) ::, 0.5::artist:hintobento::, 0.3::artist:takeda hiromitsu::, 0.15::artist:nyantcha::,year 2026, year 2025, oiled, shiny skin, deep skin, lustrous skin, 1.3::clear lines, black outlines, anime coloring:: -3::simple illustration::, -3::multiple images ::, -3::monochrome, greyscale:: -2::flat color::, -2::blurry:: -2.0::censored::, 1.25::highres, best quality::, very aesthetic, masterpiece, absurdres, best illustration, novel illustration",
    "k": "04175f8b49",
    "kinds": [],
-   "scale": 4
+   "scale": 4,
+   "by": "stiletto"
   },
   {
    "id": "umwzu26rg",
@@ -2904,7 +2983,8 @@ window.LIB = {
    "tags": "1.19::artist:gogalking ::, 0.5::artist:nonco ::, 0.3::artist:tenchisouha ::, 0.8::artist:baffu ::, 0.83::artist:misaka 12003-gou::, 0.6::artist:mika pikazo ::, 0.6::artist:ratatatat74 ::, 0.55::freng ::,0.2:: ie (raarami)::, 0.5::tianliang_duohe_fangdongye::, 0.5::kidmo::, 2::dim lighting, :: ::blender (medium)::, colorful, detailed eyes, 2::thick lineart::, 1.2:: shiny skin, defined shadows, deep shadows::, 1.8::strong light-shadow contrast:: , 4::high detail ::,-4:: flat color, ::, -3::simple illustration, monochrome, wet, simple back ground::, , -1::no lineart, neon::, -4::abs::, 0.1::artist collaboration::,1.5::Masterpiece, very aesthetic, best quality:: , year 2026, year 2025",
    "k": "08baeef3f1",
    "kinds": [],
-   "scale": 6.5
+   "scale": 6.5,
+   "by": "stiletto"
   },
   {
    "id": "umwzu330c",
@@ -2915,7 +2995,8 @@ window.LIB = {
    "tags": "0.7::artist:sushispin::, 0.8::artist:Yknsugar,:: 1.2::artist_pigeon666,:: 1.2::artist:le_(szs0k)::, 0.5::artist:narue::, 0.2::artist:takeshima eku::, 0.4::artist:ratatatat74, 1.3::artist:masha::, 1.2::artist:patzzi,:: ixy, 1.5::masterpiece, shiny skin, soft anatomy::, 1.6::artist:freng::, 0.7::artist:rifleman1130,:: 0.5::artist:arktic::, 0.3::artist:desert_(deserteagle0321)::,0.2::artist:clov3r::, intricate iris details, aesthetic detailed eyes, aesthetic detailed eyelashes, cinematic lighting, warm lighting, volumetric light, full clothes, very aesthetic, masterpiece, no text, color theme, 0.15::pastel colors::, 2::hue shifting, shifted color palette::, very aesthetic glowing light, vivid cerulean colors, dreamy and ethereal japanese atmosphere, {{year 2025, year 2026}}, -1::artist collaboration ::, 0.5::sharp highlight ::, 0.7::humid skin ::, 0.9::detailed skin texture ::,vivid colors, glossy skin, high contrast, glistening skin, soft colors, dynamic lighting, soft shadows, best illumination, best shadow, year 2025, best quality, amazing quality, highly detailed, very aesthetic, highres, absurdres, 8k image, 8k wallpaper, -1::high saturation ::, -1::production art ::, -1::reference sheet ::, -1::blurry ::, glossy skin, oil skin, sharp focus",
    "k": "fa6a4f55bf",
    "kinds": [],
-   "scale": 4.8
+   "scale": 4.8,
+   "by": "stiletto"
   },
   {
    "id": "umwzu48t0",
@@ -2926,7 +3007,8 @@ window.LIB = {
    "tags": "0.8::artist:au (d elete) ::, 0.9::artist:wlop::, 1.5::artist:projecttiger ::, 0.8::artist:ask (askzy) ::, 1.3::artist:ramanda ::, 1.3::artist:kurono mitsuki ::, 0.8::artist:fov ps ::, 1.8::artist:mx2j ::, 0.9::artist:nama udon ::, 3::year 2025, year 2024, ::, ,-1.5::censored::, -2::bad anatomy::, -1::depth of field, blurry, x-ray::, 1::locatio ::, highres, 8k, absurdres, best quality, absurdly detailed composition, masterpiece, ::,3::very aesthetic ::, -6::artist collaboration ::, solo artist ::, -2::simple illustration, multiple viewes::, -1::monochrome, greyscale, jaggy lines ::",
    "k": "29d2ea3a80",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "stiletto"
   },
   {
    "id": "umwzu4xlf",
@@ -2939,7 +3021,8 @@ window.LIB = {
    "kinds": [
     "Семи-риал"
    ],
-   "scale": 7
+   "scale": 7,
+   "by": "stiletto"
   },
   {
    "id": "umx0nptcm",
@@ -2949,7 +3032,8 @@ window.LIB = {
    "house": false,
    "tags": "0.6::artist:ratatatat74 ::, artist:lubya, masterpiece, best quality, pale colors, beautiful lighting, amazing quality, very aesthetic, absurdres, year 2026, highres, soft lighting, soft focus, detailed face, detailed eyes",
    "k": "2072827b15",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umx0rwse4",
@@ -2959,7 +3043,8 @@ window.LIB = {
    "house": false,
    "tags": "0.9::artist:tamori (tamori www)::, 0.9::artist:makabakabakama::, 0.8::artist:kirochy::, 0.8::artist:angrymiloras::, 0.6::artist:sally chang::, 0.5::artist:sevi (seviyummy)::, 0.5::artist:monyami::, 0.4::artist:bojiu_xiao::, 1.4::sketchy lineart::, 1.3::dark brown lineart, colored lineart::, 1.2::colored pencil (medium)::, 1.2::visible lineart, defined lineart::, pencil lines, thin lineart, 1.4::pale colors::, 1.3::pastel colors::, washed out, low saturation, pink theme, soft coloring, white background, 1.4::pale skin, white skin::, porcelain skin, 1.3::heavy blush::, nose blush, 1.2::long eyelashes::, large eyes, sparkling eyes, glossy lips, pink lips, sparkle, cute, delicate, very aesthetic, masterpiece, best quality, year 2025",
    "k": "f62daab605",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umx1vmebx",
@@ -2969,7 +3054,8 @@ window.LIB = {
    "house": false,
    "tags": "1::artist:nickel_nike::, 0.8::artist:lunar \\(lunar 815\\)::, 0.6::artist:yeej chan::, year 2026, ai-generated, dark lighting, adult faces, good hands, -1.6::bad hands::",
    "k": "c620e19ab3",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umx9fer1k",
@@ -2979,7 +3065,8 @@ window.LIB = {
    "house": false,
    "tags": "0.9::artist:qing yan xia::, 0.8::artist:bijian de linghun::, 0.7::artist:mulihaohao::, 0.6::artist:sukly::, 0.5::artist:east 100::, 1.2::sketchy lineart::, variable line width, loose lineart, 1.2::ink wash::, brush strokes, watercolor, blotchy, 0.9::desaturated::, soft colors, muted colors, 0.8::spot color::, gold speckles, white background, fading edges, unfinished edges, 1.3::detailed face, beautiful face::, refined face, 1.2::gentle eyes, soft gaze::, detailed eyes, light eyes, relaxed eyelids, pale skin, detailed hair, very aesthetic, masterpiece, best quality, year 2025",
    "k": "d523c8a885",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umxai7ul8",
@@ -2989,7 +3076,8 @@ window.LIB = {
    "house": false,
    "tags": "outdoors, ukiyo-e, retro artstyle, western comics (style), flat color, thick outlines, limited palette, muted color, glossy skin, paper texture, border, outside border, character name, japanese text",
    "k": "7bd5c367b8",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umxgo03mk",
@@ -2999,7 +3087,8 @@ window.LIB = {
    "house": false,
    "tags": "1.25::artist:1o8k::, 1.15::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, soft shading, subtle cel shading, muted colors, low contrast, desaturated palette, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting",
    "k": "c8abc6681e",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umxngpx1f",
@@ -3009,7 +3098,8 @@ window.LIB = {
    "house": false,
    "tags": "0.77::gachiakuta::, 1.3::mogutofuoes::, 0.83::hanoyuta::",
    "k": "7152f5b98c",
-   "kinds": []
+   "kinds": [],
+   "by": "Mummy Troll"
   },
   {
    "id": "umxni81ph",
@@ -3020,7 +3110,8 @@ window.LIB = {
    "tags": "0.5::artist:daimaou ruaeru::,1.7::artist:suzumi_(ccroquette)::,0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras",
    "k": "b01319da03",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "Derry"
   },
   {
    "id": "umxnij1rx",
@@ -3031,7 +3122,8 @@ window.LIB = {
    "tags": "0.5::artist:daimaou ruaeru::,1.7::artist:suzumi_(ccroquette)::,0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras",
    "k": "b01319da03",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "boldy"
   },
   {
    "id": "umxnkx5jl",
@@ -3041,7 +3133,8 @@ window.LIB = {
    "house": false,
    "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 0.9::artist:suzumi_(ccroquette)::, 0.6::artist:faxparduo::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, 1.2::dark, high contrast, chiaroscuro::, rim lighting, deep shadows, dramatic lighting, rich colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
    "k": "df01ab7505",
-   "kinds": []
+   "kinds": [],
+   "by": "Derry"
   },
   {
    "id": "umxnkx5p7",
@@ -3052,7 +3145,8 @@ window.LIB = {
    "tags": "1.0::artist:1o8k::, 1.3::artist:suzumi_(ccroquette)::, 0.9::artist:faxparduo::, 0.6::artist:aransmind::, 0.5::sasha khmel::, 0.5::en (e898n) ::, 0.5::teeniika::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, 1.2::dark, high contrast, chiaroscuro::, rim lighting, deep shadows, dramatic lighting, rich colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
    "k": "ec277aa5ec",
    "kinds": [],
-   "scale": 6
+   "scale": 6,
+   "by": "Derry"
   },
   {
    "id": "umxnkx5t1",
@@ -3063,7 +3157,8 @@ window.LIB = {
    "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 0.4::artist:daimaou ruaeru::, 1.2::artist:suzumi_(ccroquette)::, 0.8::artist:faxparduo::, 0.5::artist:aransmind::, 0.6::artist:dang0 23::, 0.6::artist:angrymiloras::, 1.1::painterly, semi-realistic, colored lineart, flat brush strokes, matte texture::, sketch, broken lineart, 1.2::dark, high contrast, chiaroscuro::, rim lighting, deep shadows, dramatic lighting, rich colors, warm undertones, detailed facial features with loose painterly brushwork on clothing and hair, natural lighting, 1.3::cinematic filter::, masterpiece, best quality, highly detailed, absurdres, defined anatomy, very aesthetic",
    "k": "75a3587fd1",
    "kinds": [],
-   "scale": 6
+   "scale": 6,
+   "by": "Derry"
   },
   {
    "id": "umxnkx5wp",
@@ -3074,7 +3169,8 @@ window.LIB = {
    "tags": "0.5::artist:daimaou ruaeru::, 1.7::artist:suzumi_(ccroquette)::, 0.2::artist:n_sol::, very aesthetic, absurdres, year 2026, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras, 0.8::artist:1o8k::, 0.5::sasha khmel::, 1.1::painterly, colored lineart, flat brush strokes, matte texture::, loose painterly brushwork on clothing and hair",
    "k": "3e3f7f62a0",
    "kinds": [],
-   "scale": 7
+   "scale": 7,
+   "by": "Derry"
   },
   {
    "id": "umxq5dnuf",
@@ -3086,7 +3182,8 @@ window.LIB = {
    "k": "81271eae8a",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5do07",
@@ -3096,7 +3193,8 @@ window.LIB = {
    "house": false,
    "tags": "0.85::artist:ciloranko::, 0.55::artist:ask (askzy)::, 0.35::artist:ranf::, game cg",
    "k": "ae47363f34",
-   "kinds": []
+   "kinds": [],
+   "by": "boldy"
   },
   {
    "id": "umxq5do3y",
@@ -3108,7 +3206,8 @@ window.LIB = {
    "k": "a766d83c94",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5do7v",
@@ -3120,7 +3219,8 @@ window.LIB = {
    "k": "7140b02528",
    "kinds": [
     "Пастель"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dobx",
@@ -3130,7 +3230,8 @@ window.LIB = {
    "house": false,
    "tags": "0.8::artist:ask (askzy)::, 0.5::artist:ciloranko::, game cg, detailed eyes",
    "k": "14d23516d4",
-   "kinds": []
+   "kinds": [],
+   "by": "boldy"
   },
   {
    "id": "umxq5dofq",
@@ -3142,7 +3243,8 @@ window.LIB = {
    "k": "b45a45bbe1",
    "kinds": [
     "Семи-риал"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dojq",
@@ -3154,7 +3256,8 @@ window.LIB = {
    "k": "aa032ddfc5",
    "kinds": [
     "Линия"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dono",
@@ -3164,7 +3267,8 @@ window.LIB = {
    "house": false,
    "tags": "nanana184555",
    "k": "4094414ffb",
-   "kinds": []
+   "kinds": [],
+   "by": "boldy"
   },
   {
    "id": "umxq5dori",
@@ -3174,7 +3278,8 @@ window.LIB = {
    "house": false,
    "tags": "artist:amandasu",
    "k": "110fdec31e",
-   "kinds": []
+   "kinds": [],
+   "by": "boldy"
   },
   {
    "id": "umxq5dova",
@@ -3187,7 +3292,8 @@ window.LIB = {
    "kinds": [
     "Аниме",
     "Линия"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dozb",
@@ -3199,7 +3305,8 @@ window.LIB = {
    "k": "43041c9aed",
    "kinds": [
     "Аниме"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dp37",
@@ -3211,7 +3318,8 @@ window.LIB = {
    "k": "5b9dd4057a",
    "kinds": [
     "Линия"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dp78",
@@ -3223,7 +3331,8 @@ window.LIB = {
    "k": "09fa64ca8e",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dpbc",
@@ -3235,7 +3344,8 @@ window.LIB = {
    "k": "2d8d7949ad",
    "kinds": [
     "Линия"
-   ]
+   ],
+   "by": "boldy"
   },
   {
    "id": "umxq5dpfc",
@@ -3247,7 +3357,8 @@ window.LIB = {
    "k": "0258bb54b0",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "boldy"
   }
  ]
 };
