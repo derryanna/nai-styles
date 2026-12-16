@@ -55,6 +55,7 @@
   button.vote[aria-pressed="true"] { border-color: var(--accent); color: var(--text); background: #2b2436; }
   .card.nope img { opacity: .35; }
   .badge.kind { cursor: pointer; }
+  .badge.who { cursor: pointer; border-color: var(--accent); color: var(--text); }
   @media (max-width: 520px) { main { grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 10px; } .btns { flex-direction: column; } }
 </style>
 </head>
@@ -70,6 +71,7 @@
     <a class="chip" href="negatives.html">Негативы →</a>
   </div>
   <div class="bar" id="kinds"></div>
+  <div class="bar" id="whos"></div>
   <div class="bar">
     <button class="chip" id="mine" aria-pressed="false">Мои 👍</button>
     <select class="chip" id="sort" aria-label="Сортировка">
@@ -89,7 +91,7 @@
 (function () {
   var LIB = window.LIB || { styles: [] };
   var grid = document.getElementById('grid'), q = document.getElementById('q'), zoom = document.getElementById('zoom');
-  var model = '', kind = '', onlyMine = false, sortBy = '';
+  var model = '', kind = '', who = '', onlyMine = false, sortBy = '';
   var MARKS_KEY = 'nai-styles:marks:v1';
   // Общие лайки: адрес и ключ сервиса голосов лежат в votes.js. Пусто — на странице только личные лайки.
   var VOTES = window.NAI_VOTES || { url: '', key: '' };
@@ -213,6 +215,12 @@
       kb.onclick = function () { setKind(kd); };
       row.appendChild(kb);
     });
+    if (s.by) {
+      var wb = el('span', 'badge who', 'от ' + s.by);
+      wb.title = 'Показать только стили от ' + s.by;
+      wb.onclick = function () { setWho(s.by); };
+      row.appendChild(wb);
+    }
     b.appendChild(row);
     var k = keyOf(s), mine = marks[k] || 0, t = totals[k];
     if (mine === -1) c.classList.add('nope');
@@ -264,8 +272,9 @@
     var shown = LIB.styles.filter(function (s) {
       if (model && s.model !== model && s.model !== 'any') return false;
       if (kind && (s.kinds || []).indexOf(kind) < 0) return false;
+      if (who && s.by !== who) return false;
       if (onlyMine && marks[keyOf(s)] !== 1) return false;
-      return !needle || (s.name + ' ' + s.tags + ' ' + (s.kinds || []).join(' ')).toLowerCase().indexOf(needle) >= 0;
+      return !needle || (s.name + ' ' + s.tags + ' ' + (s.kinds || []).join(' ') + ' ' + (s.by || '')).toLowerCase().indexOf(needle) >= 0;
     });
     if (sortBy) {
       var order = {};
@@ -291,6 +300,31 @@
     });
     draw();
   }
+
+  function setWho(w) {
+    who = who === w ? '' : w;
+    Array.prototype.forEach.call(document.querySelectorAll('#whos .chip'), function (x) {
+      x.classList.toggle('on', x.getAttribute('data-w') === who);
+    });
+    draw();
+  }
+
+  (function whoChips() {
+    var bar = document.getElementById('whos'), have = {}, list = [];
+    LIB.styles.forEach(function (s) { if (s.by) { if (!have[s.by]) list.push(s.by); have[s.by] = (have[s.by] || 0) + 1; } });
+    if (!list.length) { bar.hidden = true; return; }
+    list.sort(function (a, b) { return have[b] - have[a]; });
+    var all = el('button', 'chip on', 'От всех');
+    all.setAttribute('data-w', '');
+    all.onclick = function () { setWho(who); };
+    bar.appendChild(all);
+    list.forEach(function (w) {
+      var ch = el('button', 'chip', 'от ' + w + ' · ' + have[w]);
+      ch.setAttribute('data-w', w);
+      ch.onclick = function () { setWho(w); };
+      bar.appendChild(ch);
+    });
+  })();
 
   (function kindChips() {
     var bar = document.getElementById('kinds'), have = {};
