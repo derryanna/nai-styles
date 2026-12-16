@@ -2577,6 +2577,75 @@ window.LIB = {
    "by": "Derry"
   },
   {
+   "id": "s206",
+   "name": "Синема, взрослые лица",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, 1.3::mature, adult, adult faces, sharp jawline, narrow eyes::, 1.2::handsome people::, detailed face, clear facial features, nose, realistic lips, -1.5::baby face, round face, child, chibi::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "9b527d1695",
+   "kinds": [],
+   "scale": 6,
+   "by": "Derry"
+  },
+  {
+   "id": "s207",
+   "name": "Синема + манхва, легко",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, 0.6::dang0_23 ::, 0.6::muksal::, 0.5::artist:nnk (nongnong) ::, 0.5::artist:juneseo ::, 1.3::mature, adult, adult faces, sharp jawline, narrow eyes::, 1.2::handsome people::, detailed face, clear facial features, nose, realistic lips, -1.5::baby face, round face, child, chibi::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "7d861e8396",
+   "kinds": [
+    "Манхва"
+   ],
+   "scale": 6,
+   "by": "Derry"
+  },
+  {
+   "id": "s208",
+   "name": "Синема и манхва пополам",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.6::artist:yoneyama mai::, 0.52::artist:ciloranko::, 0.38::artist:doremi (doremi4704)::, 0.9::dang0_23 ::, 0.8::muksal::, 0.8::artist:nnk (nongnong) ::, 0.8::artist:juneseo ::, 0.7::artist:en_(e898n) ::, manhwa style, 1.3::mature, adult, adult faces, sharp jawline, narrow eyes::, 1.2::handsome people::, detailed face, clear facial features, nose, realistic lips, -1.5::baby face, round face, child, chibi::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "43e311c429",
+   "kinds": [
+    "Манхва"
+   ],
+   "scale": 6,
+   "by": "Derry"
+  },
+  {
+   "id": "s209",
+   "name": "Манхва-лица, кино-свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::bojiu_xiao::, 0.7::109ddong::, 1.0::zeebythesea::, 1.2::al_(ahr)::, muksal, yu_yu_huadiao, 0.56::artist:yoneyama mai::, 0.49::artist:ciloranko::, 0.35::artist:doremi (doremi4704)::, 1.3::manhwa, clean lineart, aegyo sal::, 1.3::mature, adult, adult faces, sharp jawline, narrow eyes::, 1.2::handsome people::, detailed face, clear facial features, nose, realistic lips, -1.5::baby face, round face, child, chibi::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "0477c1b278",
+   "kinds": [
+    "Манхва"
+   ],
+   "scale": 6,
+   "by": "Derry"
+  },
+  {
+   "id": "s210",
+   "name": "Тёмный вебтун + синема",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.64::artist:yoneyama mai::, 0.56::artist:ciloranko::, 0.4::artist:doremi (doremi4704)::, 1.0::artist:faxparduo ::, 0.9::artist:dang0 23 ::, 0.8::artist:songjikyo::, 0.5::artist:zhumojian::, 1.2::dramatic lighting::, chiaroscuro, high contrast, 1.3::mature, adult, adult faces, sharp jawline, narrow eyes::, 1.2::handsome people::, detailed face, clear facial features, nose, realistic lips, -1.5::baby face, round face, child, chibi::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "ff91328317",
+   "kinds": [
+    "Манхва",
+    "Тёмный"
+   ],
+   "scale": 6,
+   "by": "Derry"
+  },
+  {
    "id": "umwti2xai",
    "name": "добавить нада",
    "model": "v5",
