@@ -29,6 +29,7 @@
     color: #17131d; white-space: nowrap; }
   .tagsrow { display: flex; gap: 6px; flex-wrap: wrap; }
   .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--dim); }
+  .badge.fresh { background: var(--accent); border-color: var(--accent); color: #17131d; font-weight: 700; }
   .badge.house { border-color: var(--accent); color: var(--accent); }
   .btns { display: flex; gap: 6px; }
   button.act { flex: 1; padding: 9px 6px; border-radius: 10px; border: 1px solid var(--line); background: #2b2436; color: var(--text);
@@ -186,6 +187,14 @@
     draw();
   }
 
+  // Когда стиль добавили: поле added (секунды), без него — время из id участника («u» + миллисекунды в base36). Нет даты — нет значка.
+  var FRESH_MS = 14 * 24 * 3600 * 1000;
+  function isFresh(s) {
+    var at = Number(s.added) * 1000 || (/^u[0-9a-z]{8}$/.test(s.id) ? parseInt(s.id.slice(1), 36) : 0);
+    var age = Date.now() - at;
+    return age >= 0 && age < FRESH_MS;
+  }
+
   function card(s) {
     var c = el('div', 'card');
     c.id = s.id;
@@ -206,6 +215,11 @@
     }
     b.appendChild(nr);
     var row = el('div', 'tagsrow');
+    if (isFresh(s)) {
+      var fb = el('span', 'badge fresh', 'новый');
+      fb.title = 'Добавлен за последние две недели';
+      row.appendChild(fb);
+    }
     row.appendChild(el('span', 'badge', MODEL_LABEL[s.model] || s.model));
     if (s.model === 'any' && s.drawn) row.appendChild(el('span', 'badge', 'превью на ' + (MODEL_LABEL[s.drawn] || s.drawn)));
     if (s.house) row.appendChild(el('span', 'badge house', 'по умолчанию'));
@@ -251,6 +265,10 @@
       b4.onclick = function () { copy(b4, s.tags + '\n' + cfg); };
       btns.appendChild(b4);
     }
+    var b5 = el('button', 'act', 'Ссылка');
+    b5.title = 'Скопировать ссылку на этот стиль';
+    b5.onclick = function () { copy(b5, location.href.split('#')[0] + '#' + s.id); };
+    btns.appendChild(b5);
     if (NEG_OF[s.id]) {
       var b3 = el('a', 'act', 'Негатив →');
       b3.title = 'Негатив, который идёт в паре с этим стилем';
