@@ -3493,6 +3493,19 @@ window.LIB = {
    ],
    "added": 1797426585,
    "by": "лысинки"
+  },
+  {
+   "id": "umxzi7j68",
+   "name": "YoneSain · anime cinema · JJK bias",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::",
+   "k": "b1206bdfb2",
+   "kinds": [],
+   "scale": 6,
+   "added": 1797992327,
+   "by": "stiletto"
   }
  ]
 };
