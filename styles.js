@@ -3547,6 +3547,20 @@ window.LIB = {
    "kinds": [],
    "added": 1798106177,
    "by": "лысинки"
+  },
+  {
+   "id": "umy1h1fr7",
+   "name": "Yoneyama - muted photograph",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1::artist:yoneyama mai::, 0.8::artist:ciloranko::, 0.6::artist:doremi (doremi4704)::, 0.8::au_(d_elete)::,0.8::lesly_oh::,0.8::objShep::,0.8::zero_q_0q::,0.9::etceteraart::, 1.2::naohiro_ito::,realistic,best_quality,ultra_detail,volumetric_shadow,sharp_focus,perspective,cinematic_filter,photorealistic_background,depth_of_field",
+   "k": "61d07879c8",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798111296,
+   "by": "лысинки"
   }
  ]
 };
