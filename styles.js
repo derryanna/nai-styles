@@ -3535,6 +3535,18 @@ window.LIB = {
    ],
    "added": 1798105969,
    "by": "лысинки"
+  },
+  {
+   "id": "umy1dzpzv",
+   "name": "Cinematic photography",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::au_(d_elete)::,1.3::lesly_oh::,1.4::objShep::,1.6::zero_q_0q::,0.9::etceteraart::, 1.2::naohiro_ito::,realistic,best_quality,ultra_detail,volumetric_shadow,sharp_focus,perspective,cinematic_filter,photorealistic_background,depth_of_field",
+   "k": "3c0c26bdb3",
+   "kinds": [],
+   "added": 1798106177,
+   "by": "лысинки"
   }
  ]
 };
