@@ -3520,6 +3520,21 @@ window.LIB = {
    ],
    "added": 1798105583,
    "by": "лысинки"
+  },
+  {
+   "id": "umy1dv9kb",
+   "name": "Манхва лысая пастель",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.9::dang0_23 ::, 1.8::zero_q_0q::, year 2025, 1.3::panni_xing::, 1.5::mgong520 ::, 0.8::yuyumu::, bloodybeni, 1.2::shuiliuliu::, arutera, 1.4::teeniika::",
+   "k": "1e05ab1f97",
+   "kinds": [
+    "Манхва",
+    "Пастель"
+   ],
+   "added": 1798105969,
+   "by": "лысинки"
   }
  ]
 };
