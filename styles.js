@@ -3506,6 +3506,20 @@ window.LIB = {
    "scale": 6,
    "added": 1797992327,
    "by": "stiletto"
+  },
+  {
+   "id": "umy1dmzxo",
+   "name": "стиль аниме «Цветок расцветает с достоинством»",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "`0.8::artist:yoneyama mai::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres, colorful, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text, beautiful man, anime Flower Blooms with Dignity, Kaoru Hana wa Rin to Saku,`",
+   "k": "bd97408c6f",
+   "kinds": [
+    "Аниме"
+   ],
+   "added": 1798105583,
+   "by": "лысинки"
   }
  ]
 };
