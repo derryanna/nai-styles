@@ -3561,6 +3561,20 @@ window.LIB = {
    ],
    "added": 1798111296,
    "by": "лысинки"
+  },
+  {
+   "id": "umy1h79ra",
+   "name": "Yoneyama - little muted photograph",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:yoneyama mai::, 1.0::artist:zero q 0q::, 0.85::artist:naohiro ito::, 0.8::artist:objshep::, 0.6::artist:etceteraart::, 0.55::artist:ciloranko::, year 2026, year 2025, 0.5::realistic::, -1.3::flat color::, 0.35::3d::, 0.45::film grain::, perspective, volumetric lighting, volumetric shadow, lens flare, chromatic aberration, cinematic filter, photorealistic background, depth of field, sharp focus, promotional art, ultra detail, ultra complexity, best quality, amazing quality, very aesthetic, highres, masterpiece, -2::artist collaboration::, -1::simple illustration::, no text",
+   "k": "d388a26ccf",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798111568,
+   "by": "лысинки"
   }
  ]
 };
