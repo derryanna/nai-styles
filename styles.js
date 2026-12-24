@@ -3575,6 +3575,19 @@ window.LIB = {
    ],
    "added": 1798111568,
    "by": "лысинки"
+  },
+  {
+   "id": "umy1ho0qi",
+   "name": "Пепельная нежность",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:galbae::, year 2026, 0.7::artist:daimaou ruaeru::, artist::east_100, 0.4::artist:nixeu:: 1.2::artist:suzumi_(ccroquette)::, artist:dang0 23, 0.6::artist:en_(e898n)::, painterly, semi-realistic, soft shading",
+   "k": "70544364f7",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798112349
   }
  ]
 };
