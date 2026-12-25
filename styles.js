@@ -2837,7 +2837,7 @@ window.LIB = {
   },
   {
    "id": "umwyrs455",
-   "name": "Корейский романтический вебтун, розовый, v2",
+   "name": "Корейский романтический вебтун · Songjikyo + Zhumojian",
    "model": "v5",
    "drawn": "v5",
    "house": false,
