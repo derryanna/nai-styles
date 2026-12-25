@@ -85,7 +85,9 @@ window.LIB = {
    "k": "633568e66f",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s07",
@@ -361,7 +363,9 @@ window.LIB = {
    "k": "06b12e62e9",
    "kinds": [
     "Семи-риал"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s29",
@@ -501,7 +505,9 @@ window.LIB = {
    "k": "ae23607b9f",
    "kinds": [
     "Аниме"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s40",
@@ -559,7 +565,9 @@ window.LIB = {
    "k": "b1a0b4ef9a",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s45",
@@ -708,7 +716,9 @@ window.LIB = {
    "k": "4222e1ed33",
    "kinds": [
     "Арт"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s57",
