@@ -2798,18 +2798,6 @@ window.LIB = {
    "by": "stiletto"
   },
   {
-   "id": "umwyovvgo",
-   "name": "тест",
-   "model": "any",
-   "drawn": "v5",
-   "house": false,
-   "tags": "gomzi,[[[[deyui::,tianliang duohe fangdongye, wanke, 0.5::kaede (sayappa)::, [[ruzhai::, [[[[riichu]]]],tsukishiro yuki",
-   "k": "545e794d8e",
-   "kinds": [],
-   "added": 1795766292,
-   "by": "stiletto"
-  },
-  {
    "id": "umwyq9a8n",
    "name": "мими",
    "model": "any",
