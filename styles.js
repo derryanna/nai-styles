@@ -3589,6 +3589,21 @@ window.LIB = {
    ],
    "added": 1798112349,
    "by": "мявикс"
+  },
+  {
+   "id": "umy3c6dly",
+   "name": "Жирный чёрный контур, яркий покрас",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.9::artist:yunsang ::, 0.3::artist:freng ::, 0.2::artist:mx2j ::, 0.25::artist:qiandaiyiyu ::, thick outline, black outline, 0.2:: artist:parsley-f ::, -0.1:: rio (blue archive), aegyo sal ::, incredibly absurdres, very aesthetic, highres, masterpiece, best quality, amazing quality, -3::simple illustration::, best illustration, 0.6::artist:sos adult ::, 1.6::artist:yunsang ::",
+   "k": "0f1f8f6023",
+   "kinds": [
+    "Линия"
+   ],
+   "scale": 6,
+   "added": 1798224061,
+   "by": "stirwile"
   }
  ]
 };
