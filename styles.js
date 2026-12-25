@@ -721,7 +721,9 @@ window.LIB = {
    "kinds": [
     "Арт",
     "Глянец"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s58",
@@ -733,7 +735,9 @@ window.LIB = {
    "k": "3c0c26bdb3",
    "kinds": [
     "Семи-риал"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s59",
@@ -746,7 +750,9 @@ window.LIB = {
    "kinds": [
     "Арт",
     "Тёмный"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s60",
@@ -759,7 +765,9 @@ window.LIB = {
    "kinds": [
     "Арт",
     "Тёмный"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s61",
@@ -771,7 +779,9 @@ window.LIB = {
    "k": "614b88b885",
    "kinds": [
     "Семи-риал"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s62",
@@ -784,7 +794,9 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Арт"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s63",
@@ -797,7 +809,9 @@ window.LIB = {
    "kinds": [
     "Аниме",
     "Пастель"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s64",
@@ -811,7 +825,9 @@ window.LIB = {
     "Семи-риал",
     "Арт",
     "Пастель"
-   ]
+   ],
+   "by": "Nastasia",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s65",
@@ -823,7 +839,9 @@ window.LIB = {
    "k": "2255e6c75d",
    "kinds": [
     "Семи-риал"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s66",
@@ -835,7 +853,9 @@ window.LIB = {
    "k": "18d389b2b5",
    "kinds": [
     "Манхва"
-   ]
+   ],
+   "by": "Nastasia",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s67",
@@ -848,7 +868,9 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Тёмный"
-   ]
+   ],
+   "by": "Nastasia",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s68",
@@ -860,7 +882,9 @@ window.LIB = {
    "k": "2d11aeb0b4",
    "kinds": [
     "Мульт"
-   ]
+   ],
+   "by": "Nastasia",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s69",
@@ -873,7 +897,9 @@ window.LIB = {
    "kinds": [
     "Семи-риал",
     "Глянец"
-   ]
+   ],
+   "by": "Nastasia",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s70",
@@ -886,7 +912,9 @@ window.LIB = {
    "kinds": [
     "Манхва",
     "Линия"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s71",
@@ -898,7 +926,9 @@ window.LIB = {
    "k": "edff24c34a",
    "kinds": [
     "Пастель"
-   ]
+   ],
+   "by": "Архив стилей",
+   "by_url": "https://t.me/tavvvvooosty"
   },
   {
    "id": "s72",

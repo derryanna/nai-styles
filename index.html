@@ -57,6 +57,7 @@
   .card.nope img { opacity: .35; }
   .badge.kind { cursor: pointer; }
   .badge.who { cursor: pointer; border-color: var(--accent); color: var(--text); }
+  a.badge.who { text-decoration: none; color: var(--accent); }
   @media (max-width: 520px) { main { grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 10px; } .btns { flex-direction: column; } }
 </style>
 </head>
@@ -234,6 +235,14 @@
       wb.title = 'Показать только стили от ' + s.by;
       wb.onclick = function () { setWho(s.by); };
       row.appendChild(wb);
+      if (s.by_url) {
+        var wl = el('a', 'badge who', 'тг ↗');
+        wl.href = s.by_url;
+        wl.target = '_blank';
+        wl.rel = 'noopener noreferrer';
+        wl.title = 'Автор стиля в Telegram';
+        row.appendChild(wl);
+      }
     }
     b.appendChild(row);
     var k = keyOf(s), mine = marks[k] || 0, t = totals[k];
