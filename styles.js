@@ -3851,16 +3851,13 @@ window.LIB = {
   },
   {
    "id": "umy5wrwkz",
-   "name": "Аниме, контровой закат",
+   "name": "Rusellunt · cinematic backlight",
    "model": "v5",
    "drawn": "v5",
    "house": false,
    "tags": "0.45::artist:nyantcha::, 0.45::artist:reagan_long::, 0.5::artist:masoq::, 0.5::artist:kakure_eria::, 0.75::artist:rusellunt::, 0.55::artist:rehu\\_(astd5787)::, 0.55::artist:ebora::, 0.6::artist:xipa::, 0.6::artist:sparrowl::, -3::artist collaboration, monochrome::, -2::official style, official art::, -1::flat color, no lineart::",
    "k": "b975d8c19c",
-   "kinds": [
-    "Аниме",
-    "Тёмный"
-   ],
+   "kinds": [],
    "scale": 6,
    "added": 1798379590,
    "by": "stiletto"
