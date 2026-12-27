@@ -3675,16 +3675,13 @@ window.LIB = {
   },
   {
    "id": "umy5squhk",
-   "name": "Жирный контур, приглушённая живопись",
+   "name": "Yabby · bold painterly",
    "model": "v5",
    "drawn": "v5",
    "house": false,
    "tags": "2::yabby::, 1.5::wagashi (dagashiya)::, 1.2::iuui::, 0.9::kakure eria::, 0.7::atte nanakusa::, 0.8::quasarcake::, 0.9::tianliang duohe fangdongye::, 0.5::onono imoko::, 1.3::ciloranko::, 1.5::healthyman::, 2::waonaolmao::, year 2025,1.5::medium complexity::, 0.5::high complexity::, thick lineart, dark outlines,textured, glossy, -1::simple illustration::, -1::artist collaboration::",
    "k": "28da954e59",
-   "kinds": [
-    "Арт",
-    "Линия"
-   ],
+   "kinds": [],
    "scale": 4.6,
    "added": 1798372822,
    "by": "stiletto"
