@@ -3952,6 +3952,22 @@ window.LIB = {
    "kinds": [],
    "added": 1798379590,
    "by": "stiletto"
+  },
+  {
+   "id": "umy697pru",
+   "name": "Реализм маслом, шершавый мазок",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "highres, ui_uiiiiiiiii, 1.2::realistic::, 0.43::qunqing123 ::, expert shading",
+   "k": "f1e6edbae3",
+   "kinds": [
+    "Семи-риал",
+    "Арт"
+   ],
+   "added": 1798400483,
+   "note": "Автор рисует так: CFG 5, rescale 0.7, негатив только lowres, без тегов качества",
+   "by": "Mummy Troll"
   }
  ]
 };
