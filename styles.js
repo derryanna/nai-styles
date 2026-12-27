@@ -2500,6 +2500,8 @@ window.LIB = {
     "Аниме",
     "Тёмный"
    ],
+   "parent": "umwys46d6",
+   "note": "Блок синемы с другой тройкой художников",
    "by": "Derry"
   },
   {
@@ -2513,6 +2515,8 @@ window.LIB = {
    "kinds": [
     "Аниме"
    ],
+   "parent": "umwys46d6",
+   "note": "Блок синемы с другой тройкой художников",
    "by": "Derry"
   },
   {
@@ -2526,6 +2530,8 @@ window.LIB = {
    "kinds": [
     "Аниме"
    ],
+   "parent": "umwys46d6",
+   "note": "Блок синемы с другой тройкой художников",
    "by": "Derry"
   },
   {
@@ -2540,6 +2546,8 @@ window.LIB = {
     "Аниме",
     "Ретро"
    ],
+   "parent": "umwys46d6",
+   "note": "Блок синемы с другой тройкой художников",
    "by": "Derry"
   },
   {
@@ -2667,6 +2675,7 @@ window.LIB = {
    "k": "9b527d1695",
    "kinds": [],
    "scale": 6,
+   "parent": "umwys46d6",
    "by": "Derry"
   },
   {
@@ -2681,6 +2690,7 @@ window.LIB = {
     "Манхва"
    ],
    "scale": 6,
+   "parent": "umwys46d6",
    "by": "Derry"
   },
   {
@@ -2695,6 +2705,7 @@ window.LIB = {
     "Манхва"
    ],
    "scale": 6,
+   "parent": "umwys46d6",
    "by": "Derry"
   },
   {
@@ -2709,6 +2720,7 @@ window.LIB = {
     "Манхва"
    ],
    "scale": 6,
+   "parent": "umwys46d6",
    "by": "Derry"
   },
   {
@@ -2724,6 +2736,7 @@ window.LIB = {
     "Тёмный"
    ],
    "scale": 6,
+   "parent": "umwys46d6",
    "by": "Derry"
   },
   {
@@ -2973,6 +2986,8 @@ window.LIB = {
    "kinds": [],
    "scale": 6,
    "added": 1797263493,
+   "parent": "umwys46d6",
+   "note": "Те же художники и блок, без разметки <artist> и <style>",
    "by": "stiletto"
   },
   {
