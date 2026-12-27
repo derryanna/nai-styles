@@ -108,7 +108,10 @@
   var NEG_OF = {};   // стиль → негатив, который идёт с ним в паре (страница negatives.html)
   ((window.NEG || {}).list || []).forEach(function (n) { (n.styles || []).forEach(function (id) { NEG_OF[id] = n.id; }); });
   // Семейства: у вариации в поле parent стоит id стиля-основы. Вариации не висят в общей ленте, а раскрываются под основой.
-  var BY_ID = {}, KIDS = {}, openMoms = {};
+  var BY_ID = {}, KIDS = {}, openMoms = {}, famNow = {}, searching = false;
+  // Раскрыта ли основа: как нажали; пока не нажимали — закрыта, а при поиске по словам открыта (чтобы найденное было видно).
+  function isOpen(id) { return openMoms[id] === undefined ? searching : !!openMoms[id]; }
+  function c0(id) { var m = document.getElementById(id); if (m && m.getBoundingClientRect().top < 0) m.scrollIntoView(); }
   LIB.styles.forEach(function (s) { BY_ID[s.id] = s; });
   LIB.styles.forEach(function (s) { if (isKid(s)) (KIDS[s.parent] || (KIDS[s.parent] = [])).push(s); });
   function isKid(s) { return !!(s.parent && s.parent !== s.id && BY_ID[s.parent] && !BY_ID[s.parent].parent); }
@@ -227,6 +230,15 @@
     }
     b.appendChild(nr);
     if (s.note) b.appendChild(el('div', 'note', s.note));
+    var fam = famNow[s.id];   // вариации этой основы, которые сейчас проходят поиск и фильтры
+    if (fam && fam.length) {
+      var open = isOpen(s.id);
+      var kb2 = el('button', 'kids', 'Вариации · ' + fam.length + (open ? ' ▴' : ' ▾'));
+      kb2.title = 'Этот стиль — основа: показать или спрятать его вариации сразу за ним';
+      kb2.setAttribute('aria-expanded', String(open));
+      kb2.onclick = function () { openMoms[s.id] = !open; draw(); c0(s.id); };
+      b.appendChild(kb2);
+    }
     var row = el('div', 'tagsrow');
     if (isKid(s)) {
       var mb = el('span', 'badge kidof', 'вариация · ' + BY_ID[s.parent].name);
@@ -303,13 +315,6 @@
       btns.appendChild(b3);
     }
     b.appendChild(btns);
-    if (KIDS[s.id]) {
-      var kb2 = el('button', 'kids', 'Вариации · ' + KIDS[s.id].length + (openMoms[s.id] ? ' ▴' : ' ▾'));
-      kb2.title = 'Этот стиль — основа: показать или спрятать его вариации';
-      kb2.setAttribute('aria-expanded', String(!!openMoms[s.id]));
-      kb2.onclick = function () { openMoms[s.id] = !openMoms[s.id]; draw(); };
-      b.appendChild(kb2);
-    }
     var d = el('details');
     d.appendChild(el('summary', null, 'Показать теги'));
     d.appendChild(el('p', null, s.tags));
@@ -320,7 +325,7 @@
 
   function draw() {
     var needle = q.value.trim().toLowerCase();
-    var tree = !needle && !kind && !who && !onlyMine;   // без поиска и фильтров вариации свёрнуты под основой
+    searching = !!needle;
     grid.textContent = '';
     var shown = LIB.styles.filter(function (s) {
       if (model && s.model !== model && s.model !== 'any') return false;
@@ -340,17 +345,17 @@
       shown.sort(function (a, b) { return score(b) - score(a) || order[a.id] - order[b.id]; });
     }
     var total = shown.length;
-    if (tree) {
-      var okKid = {};
-      shown.forEach(function (s) { if (isKid(s)) okKid[s.id] = 1; });
-      var flat = [];
-      shown.forEach(function (s) {
-        if (isKid(s)) return;
-        flat.push(s);
-        if (openMoms[s.id]) (KIDS[s.id] || []).forEach(function (kd) { if (okKid[kd.id]) flat.push(kd); });
-      });
-      shown = flat;
-    }
+    // Вариации всегда идут сразу за своей основой, в любом режиме. Основа не прошла фильтр — вариация стоит обычной карточкой.
+    var on = {}, flat = [];
+    shown.forEach(function (s) { on[s.id] = 1; });
+    famNow = {};
+    shown.forEach(function (s) { if (isKid(s) && on[s.parent]) (famNow[s.parent] || (famNow[s.parent] = [])).push(s); });
+    shown.forEach(function (s) {
+      if (isKid(s) && on[s.parent]) return;
+      flat.push(s);
+      if (famNow[s.id] && isOpen(s.id)) famNow[s.id].forEach(function (kd) { flat.push(kd); });
+    });
+    shown = flat;
     shown.forEach(function (s) { grid.appendChild(card(s)); });
     if (!shown.length) {
       grid.appendChild(el('div', 'empty', onlyMine ? 'Лайков пока нет: нажми 👍 на карточке.' : 'Ничего не нашлось.'));
@@ -420,7 +425,7 @@
     });
   })();
 
-  q.oninput = draw;
+  q.oninput = function () { openMoms = {}; draw(); };   // новый поиск: найденные вариации снова раскрыты под своей основой
   Array.prototype.forEach.call(document.querySelectorAll('button.chip[data-m]'), function (ch) {
     ch.onclick = function () {
       model = ch.getAttribute('data-m');
