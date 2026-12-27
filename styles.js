@@ -3651,16 +3651,13 @@ window.LIB = {
   },
   {
    "id": "umy5squ6p",
-   "name": "Штриховка тушью, готика в пастели",
+   "name": "Itzah · pastel gothic",
    "model": "v5",
    "drawn": "v5",
    "house": false,
    "tags": "1.3::artist:itzah, artist:godiva ghoul ::, 1::artist:chenpeipeiii::, 0.5::artist: dlckrpwjd111, artist:tp p pt::, ::artist:sil435 ::, artist:aseupilin666, -4::artist collaboration::, pastel tones, gothic, soft lighting, best quality, amazing quality, very aesthetic, incredibly absurdres, year 2025, year 2024, very aesthetic, masterpiece, no text, -1::flat color::",
    "k": "9a7e62124d",
-   "kinds": [
-    "Пастель",
-    "Линия"
-   ],
+   "kinds": [],
    "added": 1798372821,
    "by": "stiletto"
   },
