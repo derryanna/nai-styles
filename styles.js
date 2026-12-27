@@ -3632,6 +3632,68 @@ window.LIB = {
    "scale": 6,
    "added": 1798224061,
    "by": "stirwile"
+  },
+  {
+   "id": "umy5squ6p",
+   "name": "Штриховка тушью, готика в пастели",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.3::artist:itzah, artist:godiva ghoul ::, 1::artist:chenpeipeiii::, 0.5::artist: dlckrpwjd111, artist:tp p pt::, ::artist:sil435 ::, artist:aseupilin666, -4::artist collaboration::, pastel tones, gothic, soft lighting, best quality, amazing quality, very aesthetic, incredibly absurdres, year 2025, year 2024, very aesthetic, masterpiece, no text, -1::flat color::",
+   "k": "9a7e62124d",
+   "kinds": [
+    "Пастель",
+    "Линия"
+   ],
+   "added": 1798372821,
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5squd4",
+   "name": "Глянцевая кожа, полуреализм",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "2::artist:teshima nari ::, 0.8::artist:sweetonedollar ::, 0.7::artist:kawakami masaki ::, 0.5::artist:sohn woohyung ::, 0.5::artist:gogalking ::, 0.3::artist:healthyman ::, 0.2::artist:rella ::, year 2025, -1::artist collaboration ::, photorealistic, tareme, 1.3::subsurface scattering, realistic skin texture, pores, shiny skin, glossy skin ::,incredibly absurdres, very aesthetic, highres, masterpiece, best quality, amazing quality, -3::simple illustration ::, best illustration, novel illustration",
+   "k": "a4e60a557b",
+   "kinds": [
+    "Семи-риал",
+    "Глянец"
+   ],
+   "added": 1798372822,
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5squhk",
+   "name": "Жирный контур, приглушённая живопись",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "2::yabby::, 1.5::wagashi (dagashiya)::, 1.2::iuui::, 0.9::kakure eria::, 0.7::atte nanakusa::, 0.8::quasarcake::, 0.9::tianliang duohe fangdongye::, 0.5::onono imoko::, 1.3::ciloranko::, 1.5::healthyman::, 2::waonaolmao::, year 2025,1.5::medium complexity::, 0.5::high complexity::, thick lineart, dark outlines,textured, glossy, -1::simple illustration::, -1::artist collaboration::",
+   "k": "28da954e59",
+   "kinds": [
+    "Арт",
+    "Линия"
+   ],
+   "scale": 4.6,
+   "added": 1798372822,
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5squlx",
+   "name": "Чистое аниме, перламутровый блик",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.1::misaka 12003-gou ::, 0.3::houtengeki ::, 0.4::toma ::, 0.3::ebora ::, 0.4::himemura saki ::, 1.1::typehatena ::, 0.4::artist:pumpkinspicelatte ::, 0.8::wagashi (dagashiya) ::, 0.8::utsusumi kio ::, 0.2::onono imoko::, 0.6::modare ::, 1.1::mameojitan, 0.8::artist:shinjiro ::, artist:imamura ryou, 0.5::healthyman ::, 0.3::nyantcha ::, 0.4:: ie (raarami), 0.4::nonco ::, 0.3::freng ::, 0.4::ohisashiburi ::, 0.3::ixy ::, 0.6::oekaki, soft outlines::, year 2025, year 2026, very aesthetic, amazing quality, -1::thick lineart ::, 0.2::outer highlight, smooth gradients, absurdres, natural waist, anti aliasing, natural colors, muted color, faded lines, lineless, transparent lines,subtle scenery, distant environmental details, harmonious composition, ample negative space, character-centered composition, soft natural lighting::",
+   "k": "0c9e6b1f8a",
+   "kinds": [
+    "Аниме",
+    "Глянец"
+   ],
+   "scale": 6,
+   "added": 1798372822,
+   "by": "stiletto"
   }
  ]
 };
