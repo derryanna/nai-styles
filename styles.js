@@ -3928,7 +3928,7 @@ window.LIB = {
   },
   {
    "id": "umy5wrx2l",
-   "name": "Насыщенный покрас, тёплая кожа",
+   "name": "Shinjiro · rich coloring",
    "model": "v5",
    "drawn": "v5",
    "house": false,
