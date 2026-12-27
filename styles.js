@@ -3902,15 +3902,13 @@ window.LIB = {
   },
   {
    "id": "umy5wrwtt",
-   "name": "Мягкое аниме, персиковый свет",
+   "name": "Shisantian · peach glow",
    "model": "v5",
    "drawn": "v5",
    "house": false,
    "tags": "0.8::shisantian ::, 0.1::misaka 12003-gou ::, 0.3::houtengeki ::, 0.4::toma ::, 0.3::ebora ::, 0.4::himemura saki ::, typehatena, 0.6::artist:pumpkinspicelatte ::, ::wagashi (dagashiya) ::, 0.8::utsusumi kio ::, 0.6::modare ::, mameojitan, 0.8::artist:shinjiro ::, artist:imamura ryou, 0.9::healthyman ::, 0.3::nyantcha ::, 0.4:: ie (raarami), 0.5::artist:hiro (dismaless) ::, 0.4::nonco ::, 0.6::dorontabi ::, 0.4::ohisashiburi ::, 0.4::ixy ::, 0.5::flat color ::, 0.5::oekaki ::, year 2025, year 2026, high complexity, masterpiece, best quality, very aesthetic, high quality, highres, highly detailed, -0.5::jaggy lines ::",
    "k": "486b60b8a3",
-   "kinds": [
-    "Аниме"
-   ],
+   "kinds": [],
    "scale": 6,
    "added": 1798379590,
    "by": "stiletto"
