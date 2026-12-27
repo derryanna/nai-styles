@@ -58,6 +58,12 @@
   .badge.kind { cursor: pointer; }
   .badge.who { cursor: pointer; border-color: var(--accent); color: var(--text); }
   a.badge.who { text-decoration: none; color: var(--accent); }
+  .note { color: var(--dim); font-size: 13px; }
+  .card.kid { border-style: dashed; border-color: var(--accent); }
+  .badge.kidof { cursor: pointer; border-color: var(--accent); color: var(--accent); }
+  button.kids { padding: 9px 6px; border-radius: 10px; border: 1px solid var(--accent); background: transparent; color: var(--text);
+    font: inherit; cursor: pointer; }
+  button.kids[aria-expanded="true"] { background: #2b2436; }
   @media (max-width: 520px) { main { grid-template-columns: repeat(2, 1fr); gap: 10px; padding: 10px; } .btns { flex-direction: column; } }
 </style>
 </head>
@@ -101,6 +107,11 @@
   var MODEL_LABEL = { 'v5': 'V5', '4.5': '4.5', 'any': 'любая модель' };
   var NEG_OF = {};   // стиль → негатив, который идёт с ним в паре (страница negatives.html)
   ((window.NEG || {}).list || []).forEach(function (n) { (n.styles || []).forEach(function (id) { NEG_OF[id] = n.id; }); });
+  // Семейства: у вариации в поле parent стоит id стиля-основы. Вариации не висят в общей ленте, а раскрываются под основой.
+  var BY_ID = {}, KIDS = {}, openMoms = {};
+  LIB.styles.forEach(function (s) { BY_ID[s.id] = s; });
+  LIB.styles.forEach(function (s) { if (isKid(s)) (KIDS[s.parent] || (KIDS[s.parent] = [])).push(s); });
+  function isKid(s) { return !!(s.parent && s.parent !== s.id && BY_ID[s.parent] && !BY_ID[s.parent].parent); }
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -197,7 +208,7 @@
   }
 
   function card(s) {
-    var c = el('div', 'card');
+    var c = el('div', 'card' + (isKid(s) ? ' kid' : ''));
     c.id = s.id;
     var img = el('img');
     img.src = 'img/' + s.id + '.webp';
@@ -215,7 +226,14 @@
       nr.appendChild(sc);
     }
     b.appendChild(nr);
+    if (s.note) b.appendChild(el('div', 'note', s.note));
     var row = el('div', 'tagsrow');
+    if (isKid(s)) {
+      var mb = el('span', 'badge kidof', 'вариация · ' + BY_ID[s.parent].name);
+      mb.title = 'Показать стиль-основу и все его вариации';
+      mb.onclick = function () { showFamily(s.parent); };
+      row.appendChild(mb);
+    }
     if (isFresh(s)) {
       var fb = el('span', 'badge fresh', 'новый');
       fb.title = 'Добавлен за последние две недели';
@@ -285,6 +303,13 @@
       btns.appendChild(b3);
     }
     b.appendChild(btns);
+    if (KIDS[s.id]) {
+      var kb2 = el('button', 'kids', 'Вариации · ' + KIDS[s.id].length + (openMoms[s.id] ? ' ▴' : ' ▾'));
+      kb2.title = 'Этот стиль — основа: показать или спрятать его вариации';
+      kb2.setAttribute('aria-expanded', String(!!openMoms[s.id]));
+      kb2.onclick = function () { openMoms[s.id] = !openMoms[s.id]; draw(); };
+      b.appendChild(kb2);
+    }
     var d = el('details');
     d.appendChild(el('summary', null, 'Показать теги'));
     d.appendChild(el('p', null, s.tags));
@@ -295,13 +320,14 @@
 
   function draw() {
     var needle = q.value.trim().toLowerCase();
+    var tree = !needle && !kind && !who && !onlyMine;   // без поиска и фильтров вариации свёрнуты под основой
     grid.textContent = '';
     var shown = LIB.styles.filter(function (s) {
       if (model && s.model !== model && s.model !== 'any') return false;
       if (kind && (s.kinds || []).indexOf(kind) < 0) return false;
       if (who && s.by !== who) return false;
       if (onlyMine && marks[keyOf(s)] !== 1) return false;
-      return !needle || (s.name + ' ' + s.tags + ' ' + (s.kinds || []).join(' ') + ' ' + (s.by || '')).toLowerCase().indexOf(needle) >= 0;
+      return !needle || (s.name + ' ' + (s.note || '') + ' ' + s.tags + ' ' + (s.kinds || []).join(' ') + ' ' + (s.by || '')).toLowerCase().indexOf(needle) >= 0;
     });
     if (sortBy) {
       var order = {};
@@ -313,11 +339,35 @@
       };
       shown.sort(function (a, b) { return score(b) - score(a) || order[a.id] - order[b.id]; });
     }
+    var total = shown.length;
+    if (tree) {
+      var okKid = {};
+      shown.forEach(function (s) { if (isKid(s)) okKid[s.id] = 1; });
+      var flat = [];
+      shown.forEach(function (s) {
+        if (isKid(s)) return;
+        flat.push(s);
+        if (openMoms[s.id]) (KIDS[s.id] || []).forEach(function (kd) { if (okKid[kd.id]) flat.push(kd); });
+      });
+      shown = flat;
+    }
     shown.forEach(function (s) { grid.appendChild(card(s)); });
     if (!shown.length) {
       grid.appendChild(el('div', 'empty', onlyMine ? 'Лайков пока нет: нажми 👍 на карточке.' : 'Ничего не нашлось.'));
     }
-    document.getElementById('count').textContent = 'Стилей: ' + shown.length + ' из ' + LIB.styles.length;
+    document.getElementById('count').textContent = 'Стилей: ' + total + ' из ' + LIB.styles.length;
+  }
+
+  function showFamily(momId) {
+    q.value = ''; kind = ''; who = ''; onlyMine = false;
+    Array.prototype.forEach.call(document.querySelectorAll('#kinds .chip'), function (x) { x.classList.toggle('on', x.getAttribute('data-k') === ''); });
+    Array.prototype.forEach.call(document.querySelectorAll('#whos .chip'), function (x) { x.classList.toggle('on', x.getAttribute('data-w') === ''); });
+    var mine = document.getElementById('mine');
+    mine.classList.remove('on'); mine.setAttribute('aria-pressed', 'false');
+    openMoms[momId] = true;
+    draw();
+    var m = document.getElementById(momId);
+    if (m) m.scrollIntoView();
   }
 
   function setKind(kd) {
@@ -386,6 +436,8 @@
   };
   document.getElementById('sort').onchange = function () { sortBy = this.value; draw(); };
   zoom.onclick = function () { zoom.classList.remove('on'); };
+  var want = location.hash ? BY_ID[location.hash.slice(1)] : null;   // ссылка на вариацию: сначала раскрываем её основу
+  if (want && isKid(want)) openMoms[want.parent] = true;
   draw();
   loadTotals();
   var hit = location.hash && document.getElementById(location.hash.slice(1));   // пришли со страницы негативов
