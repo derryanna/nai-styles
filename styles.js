@@ -3694,6 +3694,230 @@ window.LIB = {
    "scale": 6,
    "added": 1798372822,
    "by": "stiletto"
+  },
+  {
+   "id": "umy5wrvaw",
+   "name": "YoneSain · 591 · мягкая тень",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 0.8::shisantian ::, 0.1::misaka 12003-gou ::, 0.3::houtengeki ::, 0.4::toma ::, 0.3::ebora ::, 0.4::himemura saki ::, typehatena, 0.6::artist:pumpkinspicelatte ::, ::wagashi (dagashiya) ::, 0.8::utsusumi kio ::, 0.6::modare ::, mameojitan, 0.8::artist:shinjiro ::, artist:imamura ryou, 0.9::healthyman ::, 0.3::nyantcha ::, 0.4:: ie (raarami), 0.5::artist:hiro (dismaless) ::, 0.4::nonco ::, 0.6::dorontabi ::, 0.4::ohisashiburi ::, 0.4::ixy ::, 0.5::flat color ::, 0.5::oekaki ::, year 2025, year 2026, high complexity, masterpiece, best quality, very aesthetic, high quality, highres, highly detailed, -0.5::jaggy lines ::",
+   "k": "19a4ea7bb7",
+   "kinds": [],
+   "added": 1798379588,
+   "parent": "umxzi7j68",
+   "note": "Тени мягче, свет рассеянный, лицо спокойнее",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrvgt",
+   "name": "YoneSain · 712 · чистая линия",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 0.55::artist:horikoshi_kouhei ::, 0.55::artist:xipa ::, 0.55::artist:solipsist ::, 0.6::artist:87gi ::, 0.6::artist:rusellunt ::, 0.5::artist:ebora ::, 0.5::artist:reagan_long ::, year 2025, year 2026, masterpiece, amazing quality, best quality, very aesthetic, highres, incredibly absurdres, detailed shading, fine details, cinematic lighting, dot nose, 3D, depth of field",
+   "k": "dde7d3ca67",
+   "kinds": [
+    "Линия"
+   ],
+   "added": 1798379588,
+   "parent": "umxzi7j68",
+   "note": "Линия чётче, цвет плотнее, цветной каймы меньше",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrvl7",
+   "name": "YoneSain · 715 · контраст",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, ::artist:ciloranko::, 1.1::artist:xipa::, 0.8::artist:freng::, 1.2::artist:jp06 ::, 1.3::artist:waonaolmao::, 1.1::artist:mx2j::, 0.8::artist:ebora::, 1::artist:rehu (astd5787)::, 0.7::artist:healthyman::, 0.6::artist:ssambatea::, 1.2::artist:solipsist::, 0.9::artist:some1else45 ::, 0.7::artist:gogalking::, 0.9::artist:flasso::, 0.9::artist:ie (raarami):: -1::flat color, jaggy lines::, -2::artist collaboration::, dot nose::, year 2025, year 2024, year 2026, high complexity",
+   "k": "d525ddb116",
+   "kinds": [],
+   "added": 1798379588,
+   "parent": "umxzi7j68",
+   "note": "Жёстче контраст и линия, насыщенный закат",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrvpp",
+   "name": "YoneSain · 727 · тёплая дымка",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 0.9::shisantian ::, 0.1::misaka 12003-gou ::, 0.3::ebora ::, 0.6::himemura saki ::, 1.1::typehatena ::, 0.6::artist:pumpkinspicelatte ::, 0.9::wagashi (dagashiya) ::, 0.8::utsusumi kio ::, 0.6::modare ::, 1.1::mameojitan ::, 0.8::artist:shinjiro ::, artist:imamura ryou, 0.5::artist:lunch (shin new), 1.2::healthyman ::, 0.3::nyantcha ::, 0.4:: ie (raarami), 0.5::artist:hiro (dismaless) ::, 0.4::nonco ::, 0.3::shirabi ::, 0.5::dorontabi ::, 0.2::ohisashiburi ::, 0.4::ixy ::, 0.3::artist:xipa::, -0.5::jaggy lines, thick lineart ::, 0.5::pixel art, 0.5::flat color ::, 0.8::oekaki ::, 0.2::vector trace ::, year 2025, year 2026, high complexity, masterpiece, best quality, very aesthetic, high quality, highres, highly detailed, good proportions,small head",
+   "k": "66aab14a87",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798379588,
+   "parent": "umxzi7j68",
+   "note": "Теплее и туманнее, больше блика в кадре",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrvtx",
+   "name": "YoneSain · 742 · плоская пастель",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, year 2026, year 2025, year 2024, flat color, incredibly absurdres, very aesthetic, highres, masterpiece, best quality, amazing quality, no text, pastel colors, colored eyelashes, 0.6::soft shading::, colored lineart, 0.8::artist:nocopyrightgirl::, 1.2::artist:niwabuki::, 0.6::artist:ask (askzy)::, 0.4::artist:starmilk::, 0.8::artist:takarai shunsuke::, very aesthetic, amazing quality, no text, , very aesthetic, amazing quality, no text",
+   "k": "95ba5d273d",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798379589,
+   "parent": "umxzi7j68",
+   "note": "Плоский покрас, розово-сиреневая пастель",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrvy9",
+   "name": "YoneSain · 744 · штриховка",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 1.3::artist:itzah, artist:godiva ghoul ::, 1::artist:chenpeipeiii::, 0.5::artist: dlckrpwjd111, artist:tp p pt::, ::artist:sil435 ::, artist:aseupilin666, -4::artist collaboration::, pastel tones, gothic, soft lighting, best quality, amazing quality, very aesthetic, incredibly absurdres, year 2025, year 2024, very aesthetic, masterpiece, no text, -1::flat color::",
+   "k": "25c489a015",
+   "kinds": [
+    "Линия"
+   ],
+   "added": 1798379589,
+   "parent": "umxzi7j68",
+   "note": "Штриховка тушью поверх света синемы",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrw3c",
+   "name": "YoneSain · 759 · плотный цвет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 0.8::artist:shishigaj5 ::, 0.6::artist:kani biimu ::, 0.9::artist:shisantian ::, 0.2::artist:ebora ::, 0.4::artist:ohisashiburi ::, 0.5::artist:urushihara satoshi ::, 0.6::artist:butterchalk ::, year 2025, year 2026,1::realistic skin ::, 0.8::colorful skin glint ::, 0.3::chromatic aberration ::, depth of field, soft outline, ultra complexity, 0.6::no lineart ::,-1::film grain,static,signature, artist name,paper ::",
+   "k": "21ef2f0663",
+   "kinds": [],
+   "added": 1798379589,
+   "parent": "umxzi7j68",
+   "note": "Темнее и плотнее, гладкая кожа",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrw7t",
+   "name": "YoneSain · 768 · холодное небо",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 0.45::artist:nyantcha::, 0.45::artist:reagan_long::, 0.5::artist:masoq::, 0.5::artist:kakure_eria::, 0.75::artist:rusellunt::, 0.55::artist:rehu\\_(astd5787)::, 0.55::artist:ebora::, 0.6::artist:xipa::, 0.6::artist:sparrowl::, -3::artist collaboration, monochrome::, -2::official style, official art::, -1::flat color, no lineart::",
+   "k": "f0edb8e642",
+   "kinds": [],
+   "added": 1798379589,
+   "parent": "umxzi7j68",
+   "note": "Прохладнее небо, резче лицо и взгляд",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrwc7",
+   "name": "YoneSain · 469 · тёплый закат",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 0.5::artist:ok o o :: , 0.8::hiramedousa :: , 0.3::solipsist :: , 0.6::rusellunt, wanaata ::, , 0.8::photorealistic::, 0.4::novel illustration, modern art, pastel texture, flat color, soft color, sepia, ::, -1.5::thick lips::, detailed skin texture, -2::artist collaboration::, year 2025, year 2026, best quality, amazing quality, very aesthetic, absurdres, masterpiece, detailed background",
+   "k": "fc82fb5b52",
+   "kinds": [],
+   "added": 1798379589,
+   "parent": "umxzi7j68",
+   "note": "Спокойный тёплый покрас, деталей меньше",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrwgo",
+   "name": "YoneSain · 113 · полуреализм",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:songjikyo::, 0.8::artist:yoneyama mai::, 0.7::artist:sainker::, 0.7::artist:ciloranko::, 0.5::artist:doremi (doremi4704)::, year 2026, year 2025, anime coloring, anime screenshot, jujutsu kaisen, -1.2::flat color::, 0.3::3d::, 0.4::flim grain::, 2d, lens flare, depthness, chromatic aberration, animated, promotional art, {{{volumetric lighting, depth of field, best quality, amazing quality, very aesthetic, highres, incredibly absurdres}}}, {colorful}, ultra complexity, very aesthetic, best illustration, novel illustration, masterpiece, -2::artist collaboration::, -1::simple illustration::, 2::artist:teshima nari ::, 0.8::artist:sweetonedollar ::, 0.7::artist:kawakami masaki ::, 0.5::artist:sohn woohyung ::, 0.5::artist:gogalking ::, 0.3::artist:healthyman ::, 0.2::artist:rella ::, year 2025, -1::artist collaboration ::, photorealistic, tareme, 1.3::subsurface scattering, realistic skin texture, pores, shiny skin, glossy skin ::,incredibly absurdres, very aesthetic, highres, masterpiece, best quality, amazing quality, -3::simple illustration ::, best illustration, novel illustration",
+   "k": "76a3010771",
+   "kinds": [
+    "Семи-риал"
+   ],
+   "added": 1798379589,
+   "parent": "umxzi7j68",
+   "note": "Реалистичнее лицо и пропорции, тонкая линия",
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrwkz",
+   "name": "Аниме, контровой закат",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.45::artist:nyantcha::, 0.45::artist:reagan_long::, 0.5::artist:masoq::, 0.5::artist:kakure_eria::, 0.75::artist:rusellunt::, 0.55::artist:rehu\\_(astd5787)::, 0.55::artist:ebora::, 0.6::artist:xipa::, 0.6::artist:sparrowl::, -3::artist collaboration, monochrome::, -2::official style, official art::, -1::flat color, no lineart::",
+   "k": "b975d8c19c",
+   "kinds": [
+    "Аниме",
+    "Тёмный"
+   ],
+   "scale": 6,
+   "added": 1798379590,
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrwpc",
+   "name": "Аниме, тёплый контур",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.55::artist:horikoshi_kouhei ::, 0.55::artist:xipa ::, 0.55::artist:solipsist ::, 0.6::artist:87gi ::, 0.6::artist:rusellunt ::, 0.5::artist:ebora ::, 0.5::artist:reagan_long ::, year 2025, year 2026, masterpiece, amazing quality, best quality, very aesthetic, highres, incredibly absurdres, detailed shading, fine details, cinematic lighting, dot nose, 3D, depth of field",
+   "k": "dac07b4e81",
+   "kinds": [
+    "Аниме",
+    "Линия"
+   ],
+   "scale": 6,
+   "added": 1798379590,
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrwtt",
+   "name": "Мягкое аниме, персиковый свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::shisantian ::, 0.1::misaka 12003-gou ::, 0.3::houtengeki ::, 0.4::toma ::, 0.3::ebora ::, 0.4::himemura saki ::, typehatena, 0.6::artist:pumpkinspicelatte ::, ::wagashi (dagashiya) ::, 0.8::utsusumi kio ::, 0.6::modare ::, mameojitan, 0.8::artist:shinjiro ::, artist:imamura ryou, 0.9::healthyman ::, 0.3::nyantcha ::, 0.4:: ie (raarami), 0.5::artist:hiro (dismaless) ::, 0.4::nonco ::, 0.6::dorontabi ::, 0.4::ohisashiburi ::, 0.4::ixy ::, 0.5::flat color ::, 0.5::oekaki ::, year 2025, year 2026, high complexity, masterpiece, best quality, very aesthetic, high quality, highres, highly detailed, -0.5::jaggy lines ::",
+   "k": "486b60b8a3",
+   "kinds": [
+    "Аниме"
+   ],
+   "scale": 6,
+   "added": 1798379590,
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrwyb",
+   "name": "Мягкое аниме, розовый вечер",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.3::idolmaster shiny colors::, 0.8::shisantian ::, 0.1::misaka 12003-gou ::, 0.3::houtengeki ::, 0.4::toma ::, 0.3::ebora ::, 0.4::himemura saki ::, typehatena, 0.6::artist:pumpkinspicelatte ::, ::wagashi (dagashiya) ::, 0.8::utsusumi kio ::, 0.6::modare ::, 1.1::mameojitan ::, 1.3::artist:shinjiro ::, artist:imamura ryou, 0.9::healthyman ::, 0.3::nyantcha ::, 0.4:: ie (raarami), 0.5::artist:hiro (dismaless) ::, 0.4::nonco ::, 0.6::dorontabi ::, 0.4::ohisashiburi ::, 0.4::ixy ::, 0.2::shirabi ::, -0.8::jaggy lines, thick lineart ::, 0.9::pixel art ::, 0.5::flat color ::, 0.5::oekaki ::, 0.3::vector trace::, year 2025, year 2026, high complexity, masterpiece, best quality, very aesthetic, high quality, highres, highly detailed",
+   "k": "faf436e7f4",
+   "kinds": [
+    "Аниме"
+   ],
+   "scale": 6,
+   "added": 1798379590,
+   "by": "stiletto"
+  },
+  {
+   "id": "umy5wrx2l",
+   "name": "Насыщенный покрас, тёплая кожа",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1::artist:shinjiro::,0.5::artist:lunch (shin new, ::, 0.5::wagashi (dagashiya),artist:imamura ryou,healthyman::, 0.5::nyantcha ,sciamano240 ::,0.8::artist:sparrowl,artist:freng ,mery (yangmalgage) ::, 0.85::fkey ::, 1.3::,artist:abbystea, artist: ramanda, artist:typehatena,::,1.2::year 2025,year 2026,::",
+   "k": "22a498f9e0",
+   "kinds": [],
+   "added": 1798379590,
+   "by": "stiletto"
   }
  ]
 };
