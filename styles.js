@@ -3688,16 +3688,13 @@ window.LIB = {
   },
   {
    "id": "umy5squlx",
-   "name": "Чистое аниме, перламутровый блик",
+   "name": "Typehatena · pearly anime",
    "model": "v5",
    "drawn": "v5",
    "house": false,
    "tags": "0.1::misaka 12003-gou ::, 0.3::houtengeki ::, 0.4::toma ::, 0.3::ebora ::, 0.4::himemura saki ::, 1.1::typehatena ::, 0.4::artist:pumpkinspicelatte ::, 0.8::wagashi (dagashiya) ::, 0.8::utsusumi kio ::, 0.2::onono imoko::, 0.6::modare ::, 1.1::mameojitan, 0.8::artist:shinjiro ::, artist:imamura ryou, 0.5::healthyman ::, 0.3::nyantcha ::, 0.4:: ie (raarami), 0.4::nonco ::, 0.3::freng ::, 0.4::ohisashiburi ::, 0.3::ixy ::, 0.6::oekaki, soft outlines::, year 2025, year 2026, very aesthetic, amazing quality, -1::thick lineart ::, 0.2::outer highlight, smooth gradients, absurdres, natural waist, anti aliasing, natural colors, muted color, faded lines, lineless, transparent lines,subtle scenery, distant environmental details, harmonious composition, ample negative space, character-centered composition, soft natural lighting::",
    "k": "0c9e6b1f8a",
-   "kinds": [
-    "Аниме",
-    "Глянец"
-   ],
+   "kinds": [],
    "scale": 6,
    "added": 1798372822,
    "by": "stiletto"
