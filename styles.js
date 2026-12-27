@@ -3663,16 +3663,13 @@ window.LIB = {
   },
   {
    "id": "umy5squd4",
-   "name": "Глянцевая кожа, полуреализм",
+   "name": "Teshima · glossy realism",
    "model": "v5",
    "drawn": "v5",
    "house": false,
    "tags": "2::artist:teshima nari ::, 0.8::artist:sweetonedollar ::, 0.7::artist:kawakami masaki ::, 0.5::artist:sohn woohyung ::, 0.5::artist:gogalking ::, 0.3::artist:healthyman ::, 0.2::artist:rella ::, year 2025, -1::artist collaboration ::, photorealistic, tareme, 1.3::subsurface scattering, realistic skin texture, pores, shiny skin, glossy skin ::,incredibly absurdres, very aesthetic, highres, masterpiece, best quality, amazing quality, -3::simple illustration ::, best illustration, novel illustration",
    "k": "a4e60a557b",
-   "kinds": [
-    "Семи-риал",
-    "Глянец"
-   ],
+   "kinds": [],
    "added": 1798372822,
    "by": "stiletto"
   },
