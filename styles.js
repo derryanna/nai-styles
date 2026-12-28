@@ -3955,6 +3955,19 @@ window.LIB = {
    "added": 1798400483,
    "note": "Автор рисует так: CFG 5, rescale 0.7, негатив только lowres, без тегов качества",
    "by": "Mummy Troll"
+  },
+  {
+   "id": "umy6m4k2d",
+   "name": "Rusellunt · warm lineart",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.3::adult, mature::, 0.55::artist:horikoshi_kouhei ::, 0.55::artist:xipa ::, 0.55::artist:solipsist ::, 0.6::artist:87gi ::, 0.6::artist:rusellunt ::, 0.5::artist:ebora ::, 0.5::artist:reagan_long ::, year 2025, year 2026, masterpiece, amazing quality, best quality, very aesthetic, highres, incredibly absurdres, detailed shading, fine details, cinematic lighting, dot nose, 3D, depth of field",
+   "k": "434f978bbd",
+   "kinds": [],
+   "scale": 6,
+   "added": 1798422170,
+   "by": "stiletto"
   }
  ]
 };
