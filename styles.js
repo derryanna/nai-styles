@@ -3903,19 +3903,6 @@ window.LIB = {
    "by": "stiletto"
   },
   {
-   "id": "umy5wrwpc",
-   "name": "Rusellunt · warm lineart",
-   "model": "v5",
-   "drawn": "v5",
-   "house": false,
-   "tags": "0.55::artist:horikoshi_kouhei ::, 0.55::artist:xipa ::, 0.55::artist:solipsist ::, 0.6::artist:87gi ::, 0.6::artist:rusellunt ::, 0.5::artist:ebora ::, 0.5::artist:reagan_long ::, year 2025, year 2026, masterpiece, amazing quality, best quality, very aesthetic, highres, incredibly absurdres, detailed shading, fine details, cinematic lighting, dot nose, 3D, depth of field",
-   "k": "dac07b4e81",
-   "kinds": [],
-   "scale": 6,
-   "added": 1798379590,
-   "by": "stiletto"
-  },
-  {
    "id": "umy5wrwtt",
    "name": "Shisantian · peach glow",
    "model": "v5",
