@@ -3980,6 +3980,22 @@ window.LIB = {
    "kinds": [],
    "added": 1798506046,
    "by": "morri"
+  },
+  {
+   "id": "umy8bkgmz",
+   "name": "MNND · retro ink · плотный контур",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:chamsut0905 ::, 0.7::artist:japtangtang2 :: ,artist:rei_(sanbonzakura), 0.47:: artist:wakabayashi_toshiya ::, 0.45:: artist:blackbox_(blackbox9158) :: 1.20:: artist:oharu-chan ::, 0.8:: artist:yamamoto_souichirou ::, 0.25:: artist:meyoco ::, 0.75:: artist:mika_pikazo :: ,0.42:: artist:tobo_katsuo ::, 0.23:: artist:hungry_clicker :: 0.45:: artist:john_kafka ::, 0.27:: artist:na_tarapisu153 ::1.6::artist:gongzuotianxiadiyi, artist:mnnd:: 0.8:: artist:pigeon666 ::, 1.3::artist:ashinamaturi::, 1990s (style), year 2025, year 2026, marker (medium), -1.85::flat color::, vibrant colors, -2::artist collaboration ::, -2.5::photo (object)::, -2::poster (object)::,2::highres ::, 1.3::best quality ::, amazing quality, best illustration, aesthetic, masterpiece",
+   "k": "1494bc2cd2",
+   "kinds": [
+    "Линия"
+   ],
+   "added": 1798525369,
+   "parent": "umy802anq",
+   "note": "Вес john_kafka исправлен на 0.45:: — темнее волосы, плотнее тени, жирнее контур",
+   "by": "Derry"
   }
  ]
 };
