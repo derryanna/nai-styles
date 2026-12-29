@@ -4122,6 +4122,18 @@ window.LIB = {
    "k": "5dba15ff78",
    "kinds": [],
    "added": 1798566648
+  },
+  {
+   "id": "umy906prv",
+   "name": "тест2",
+   "model": "any",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.4::1960s (style), retro artstyle ::, 1.2::flat color, cel shading, simple shading ::, traditional media, bold outlines, thick lineart, simple design, rounded shapes, vintage children's cartoon, painted gouache background, 1.2::muted color, faded colors, warm earthy palette ::, film grain, old tv anime screencap",
+   "k": "415407c8dd",
+   "kinds": [],
+   "added": 1798566718,
+   "by": "stiletto"
   }
  ]
 };
