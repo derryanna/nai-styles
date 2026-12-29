@@ -4121,7 +4121,8 @@ window.LIB = {
    "tags": "tove jansson (style), moomitrools (style) moomin, storybook illustration, watercolor (medium), ink, crosshatching, paper texture, traditional media, muted colors, whimsical, 1.4::1960s (style), retro artstyle ::, 1.2::flat color, cel shading, simple shading ::, traditional media, bold outlines, thick lineart, simple design, rounded shapes, vintage children's cartoon, painted gouache background, 1.2::muted color, faded colors, warm earthy palette ::, film grain, old tv anime screencap",
    "k": "5dba15ff78",
    "kinds": [],
-   "added": 1798566648
+   "added": 1798566648,
+   "by": "Mummy Troll"
   },
   {
    "id": "umy906prv",
