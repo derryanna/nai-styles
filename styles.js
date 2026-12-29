@@ -3996,6 +3996,18 @@ window.LIB = {
    "parent": "umy802anq",
    "note": "Вес john_kafka открыт двумя двоеточиями: волосы темнее, тени плотнее, контур жирнее",
    "by": "morri"
+  },
+  {
+   "id": "umy8iw9ww",
+   "name": "тест",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "5::best quality,ultra-detailed,absurdres, very aesthetic, detailed, masterpiece::,1.2::8k,4k,highres::, 0.9::oily shiny skin::, 1.3::intricate details, finely detailed features, illustration::, 1.3::detailed eyes, detailed face::, 2::highly detailed texture, sharp focus, perfect anatomy::, 3.8::ge_tianzun::,1.5::year 2024,year 2025,::,{{dino_(dinoartforame),inoitoh, nishiii26miii, vlfdus_0, year 2025, realistic, 4k}} 1.2::cinematic lighting::, -5.7::artist collaboration::, -1.2::flat_color::, very aesthetic, masterpiece, no text",
+   "k": "bd14ab4940",
+   "kinds": [],
+   "added": 1798537677,
+   "by": "stiletto"
   }
  ]
 };
