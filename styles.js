@@ -4135,6 +4135,45 @@ window.LIB = {
    "kinds": [],
    "added": 1798566718,
    "by": "stiletto"
+  },
+  {
+   "id": "umyd7bptp",
+   "name": "Приглушённый полуреал · мягкий",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.0::artist:vyqi::, 0.8::artist:1o8k::, 0.5::sasha khmel::, 0.5::en (e898n) ::, 0.5::teeniika::, 1.2::artist:suzumi_(ccroquette)::, 0.8::artist:faxparduo::, semi-realistic, muted colors, clean lineart, clean coloring, sharp focus, 1.2::cinematic filter::, detailed hair strands, flyaway hairs, defined anatomy, masterpiece, best quality, highly detailed, absurdres, very aesthetic, year 2026",
+   "k": "b327e89a36",
+   "kinds": [],
+   "scale": 6,
+   "added": 1798820573,
+   "by": "Derry"
+  },
+  {
+   "id": "umyd7bq14",
+   "name": "Своё лицо · приглушённый полуреал + тигриные глаза",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 0.63::teeniika::, 1.2::artist:suzumi_(ccroquette)::, 0.8::artist:faxparduo::, 0.8::artist:vyqi::, semi-realistic, muted colors, clean lineart, clean coloring, sharp focus, 1.2::cinematic filter::, detailed hair strands, flyaway hairs, defined anatomy, masterpiece, best quality, highly detailed, absurdres, very aesthetic, year 2026",
+   "k": "085004bf74",
+   "kinds": [],
+   "scale": 6,
+   "added": 1798820574,
+   "by": "Derry"
+  },
+  {
+   "id": "umyd7bq4x",
+   "name": "Тигр · приглушённый полуреал",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.5::artist:daimaou ruaeru::, 1.7::artist:suzumi_(ccroquette)::, 0.2::artist:n_sol::, artist:dang0 23, 1.2::artist:faxparduo::, 0.8::artist:aransmind::, artist:angrymiloras, 0.8::artist:vyqi::, 0.5::artist:1o8k::, semi-realistic, muted colors, clean lineart, clean coloring, sharp focus, 1.2::cinematic filter::, detailed hair strands, flyaway hairs, defined anatomy, masterpiece, best quality, highly detailed, absurdres, very aesthetic, year 2026",
+   "k": "a58be8270f",
+   "kinds": [],
+   "scale": 6,
+   "added": 1798820574,
+   "by": "Derry"
   }
  ]
 };
