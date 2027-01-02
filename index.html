@@ -261,8 +261,8 @@
       row.appendChild(kb);
     });
     if (s.by) {
-      var wb = el('span', 'badge who', 'от ' + s.by);
-      wb.title = 'Показать только стили от ' + s.by;
+      var wb = el('span', 'badge who', whoTxt(s.by));
+      wb.title = 'Показать только: ' + whoTxt(s.by);
       wb.onclick = function () { setWho(s.by); };
       row.appendChild(wb);
       if (s.by_url) {
@@ -391,6 +391,9 @@
     draw();
   }
 
+  // метка «находка» = стиль найден в сети, автор неизвестен: пишем её без «от»
+  function whoTxt(w) { return w === 'находка' ? w : 'от ' + w; }
+
   (function whoChips() {
     var bar = document.getElementById('whos'), have = {}, list = [];
     LIB.styles.forEach(function (s) { if (s.by) { if (!have[s.by]) list.push(s.by); have[s.by] = (have[s.by] || 0) + 1; } });
@@ -401,7 +404,7 @@
     all.onclick = function () { setWho(who); };
     bar.appendChild(all);
     list.forEach(function (w) {
-      var ch = el('button', 'chip', 'от ' + w + ' · ' + have[w]);
+      var ch = el('button', 'chip', whoTxt(w) + ' · ' + have[w]);
       ch.setAttribute('data-w', w);
       ch.onclick = function () { setWho(w); };
       bar.appendChild(ch);
