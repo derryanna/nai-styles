@@ -4540,6 +4540,51 @@ window.LIB = {
    ],
    "added": 1798918286,
    "by": "находка"
+  },
+  {
+   "id": "umyetyic8",
+   "name": "Свой · блики и глаза",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 1.2::artist:suzumi_(ccroquette)::, 0.8::artist:faxparduo::, 0.9::artist:umi (oneinchswing) ::, 0.6::artist:astrocatsama ::, masterpiece, very aesthetic, year 2026, colorful, vibrant colors, rich saturated colors, 1::watercolor::, subtle texture, organic linework, broken lineart, 1.5::colored lineart::, 1.2::soft lineart::, -1.5::black outline::, 2::detailed textures::, 3::detailed hair::, 1.3::iridescent ::, 1.2::shiny hair ::, lens flare, diffraction spikes, glint, 1.4::detailed eyes ::, eye reflection, sparkling eyes",
+   "k": "c02cc620b3",
+   "kinds": [
+    "Глянец"
+   ],
+   "scale": 6,
+   "added": 1798919054,
+   "by": "Derry"
+  },
+  {
+   "id": "umyetyiia",
+   "name": "Свой · блики, глаза, ресницы",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 1.2::artist:suzumi_(ccroquette)::, 0.8::artist:faxparduo::, 0.8::artist:umi (oneinchswing) ::, 0.5::artist:astrocatsama ::, 0.6::artist:kyezzzz ::, 0.6::artist:orie h ::, masterpiece, very aesthetic, year 2026, colorful, vibrant colors, rich saturated colors, 1::watercolor::, subtle texture, organic linework, broken lineart, 1.5::colored lineart::, 1.2::soft lineart::, -1.5::black outline::, 2::detailed textures::, 3::detailed hair::, 1.3::iridescent ::, 1.2::shiny hair ::, lens flare, diffraction spikes, glint, 1.4::detailed eyes ::, eye reflection, sparkling eyes, detailed hair strands, flyaway hairs, 1.4::long eyelashes ::, 1.2::thick eyelashes ::, colored eyelashes, detailed eyelashes",
+   "k": "f89424a312",
+   "kinds": [
+    "Глянец"
+   ],
+   "scale": 6,
+   "added": 1798919055,
+   "by": "Derry"
+  },
+  {
+   "id": "umyetyimd",
+   "name": "Свой · блики, ресницы, контраст",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:1o8k::, 0.59::sasha khmel::, 0.7::en (e898n) ::, 0.28::quilm::, 0.49::lart_art1 ::, 0.49::cuso4 suiwabutu ::, sanbonzakura, 0.35::zero_q_0q ::, 1.2::artist:suzumi_(ccroquette)::, 0.8::artist:faxparduo::, 0.8::artist:umi (oneinchswing) ::, 0.5::artist:astrocatsama ::, 0.6::artist:kyezzzz ::, 0.6::artist:orie h ::, 0.7::artist:qyzhiaiyisheng ::, 0.5::artist:zishengtian123 ::, masterpiece, very aesthetic, year 2026, colorful, vibrant colors, rich saturated colors, 1::watercolor::, subtle texture, organic linework, broken lineart, 1.5::colored lineart::, 1.2::soft lineart::, -1.5::black outline::, 2::detailed textures::, 3::detailed hair::, 1.3::iridescent ::, 1.2::shiny hair ::, lens flare, diffraction spikes, glint, 1.4::detailed eyes ::, eye reflection, sparkling eyes, detailed hair strands, flyaway hairs, 1.4::long eyelashes ::, 1.2::thick eyelashes ::, colored eyelashes, detailed eyelashes, 1.2::high contrast ::, 1.1::oil painting (medium) ::",
+   "k": "a05488b6a3",
+   "kinds": [
+    "Глянец"
+   ],
+   "scale": 6,
+   "added": 1798919055,
+   "by": "Derry"
   }
  ]
 };
