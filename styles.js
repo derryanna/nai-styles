@@ -4174,6 +4174,372 @@ window.LIB = {
    "scale": 6,
    "added": 1798820574,
    "by": "Derry"
+  },
+  {
+   "id": "umyethyrr",
+   "name": "Акварель, зерно плёнки",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:kyezzzz ::, 1.1::artist:orie h ::, artist:qyzhiaiyisheng, traditional media, film grain, watercolor (medium)",
+   "k": "f3c989a922",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798918283,
+   "by": "находка"
+  },
+  {
+   "id": "umyethyxm",
+   "name": "Размытая акварель, свободный мазок",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:dizzyisdizzy, artist:iro (mywife sunny), artist:vivinos, blurry, watercolor (medium), loose brushwork, 1.5::film grain ::",
+   "k": "51b56a715e",
+   "kinds": [
+    "Арт",
+    "Пастель"
+   ],
+   "added": 1798918283,
+   "by": "находка"
+  },
+  {
+   "id": "umyethz1m",
+   "name": "Акварель со штриховкой",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.9::artist:kokomi (aniesuakkaman) ::, 1.2::artist:bombyoon ::, 1.1::artist:aoi tete ::, 1.3::artist:glef life ::, 1.15::artist:onigiri (ginseitou) ::, faux traditional media, hatching (texture), watercolor (medium), loose brushwork",
+   "k": "d647fe195c",
+   "kinds": [
+    "Пастель",
+    "Линия"
+   ],
+   "added": 1798918283,
+   "by": "находка"
+  },
+  {
+   "id": "umyethz5s",
+   "name": "Пастель, зерно, мягкий фокус",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:thenintlichen96 ::, 1.4::artist:kyezzzz ::, artist:chocosong, 1.2::artist:aoi (cariiiie) ::, artist:mogutofuoes, artist:vivinos, artist:ise (0425), 1.4::artist:shieriru ::, artist:tp p pt, 1.6::film grain ::, 1.2::halftone ::, pastel colors, 0.6::flat color ::, 0.6::no lineart ::, 1.3::blurry ::, 1.3::brushwork ::, soft focus",
+   "k": "7c95a94ed0",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798918283,
+   "by": "находка"
+  },
+  {
+   "id": "umyethza3",
+   "name": "Пиксель + синий контур",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:noeru (noellemonade), 1.3::artist:memuro ::, 1.3::artist:cheonyeon-hi ::, 1.5::artist:hanaseto ::, 1.3::artist:caicaicaicai ni caicai ::, outline, 1.5::blue outline ::, 2::pixel art ::, 1.3::retro artstyle ::, 1.2::bloom ::, intricate details",
+   "k": "95ebb4d885",
+   "kinds": [
+    "Линия"
+   ],
+   "added": 1798918283,
+   "by": "находка"
+  },
+  {
+   "id": "umyethzef",
+   "name": "Механический карандаш, цветной контур",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:kamue, artist:paddy field, artist:sheya, artist:tp p pt, artist:nixeu, 1.3::artist:katari ::, 1.2::artist:kyezzzz ::, 1.3::artist:orie h ::, artist:nat the lich, artist:sw33t, faux traditional media, graphite (medium), sketch, 1.2::crosshatching ::, 1.2::hatching (texture) ::, colored lineart",
+   "k": "2662b79c86",
+   "kinds": [
+    "Пастель",
+    "Линия"
+   ],
+   "added": 1798918283,
+   "by": "находка"
+  },
+  {
+   "id": "umyethziw",
+   "name": "Акварель, зерно, много художников",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:ichigo usuhana, artist:kamochiru, 0.7::artist:jrpencil ::, artist:astrocatsama, 1.3::artist:aleksi remes ::, 1.15::artist:otonoha aika ::, artist:feefal, artist:loish, artist:lilwilbug, 1.7::traditional media ::, 1.7::film grain ::, watercolor (medium)",
+   "k": "6657f59da7",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798918284,
+   "by": "находка"
+  },
+  {
+   "id": "umyethzms",
+   "name": "Гранж-акварель, приглушённая",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:thenintlichen96, artist:feefal, 1.4::artist:kensight328 ::, artist:graceart0518, limited palette, 2::muted color ::, watercolor (medium), grunge, 1.3::dithering ::, 1.3::chromatic aberration ::, 1.5::blurry ::, 1.5::vignetting ::",
+   "k": "eb97eb5625",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798918284,
+   "by": "находка"
+  },
+  {
+   "id": "umyethzqp",
+   "name": "Живопись без контура, мягкий свет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:pecopecosupipi, artist:aoi tete, artist:kaigen 1025, no lineart, soft lighting, 0.7::blurry ::, loose brushwork, painterly",
+   "k": "474adccd3b",
+   "kinds": [
+    "Арт",
+    "Линия"
+   ],
+   "added": 1798918284,
+   "by": "находка"
+  },
+  {
+   "id": "umyethzua",
+   "name": "Живопись, VHS, приглушённая",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:chocosong, 1.3::artist:arowana2111 ::, artist:chan8016, artist:red medicine, artist:liowig, 1.3::painterly ::, 1.3::fine art parody ::, 1.3::faux traditional media ::, 1.3::muted color ::, depth of field, chromatic aberration, 1.3::film grain ::, 1.3::photorealistic ::",
+   "k": "88f20124b0",
+   "kinds": [
+    "Арт"
+   ],
+   "added": 1798918284,
+   "by": "находка"
+  },
+  {
+   "id": "umyethzy5",
+   "name": "Тёмный акварельный набросок, анаглиф",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:lemonail, artist:hogara, artist:memuro, 1.4::blurry ::, 1.1::anaglyph ::, 1.1::chromatic aberration ::, color splash, 1.2::watercolor (medium) ::, 1.2::sketch ::, hatching (texture), 1.3::dark ::",
+   "k": "ace156e170",
+   "kinds": [
+    "Пастель",
+    "Тёмный"
+   ],
+   "added": 1798918284,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti021",
+   "name": "fuku, один художник",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:fuku (r-i-h-o)",
+   "k": "24499616b6",
+   "kinds": [],
+   "added": 1798918284,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti062",
+   "name": "Масло, импрессионизм, барокко",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.1::artist:otonoha aika ::, artist:yukia (yukia 777), artist:hieihirai, artist:mino iii, artist:aya carmine, artist:wang-xi, artist:naruse (nal1525), artist:kyezzzz, artist:orie h, artist:qyzhiaiyisheng, artist:nat the lich, artist:fukomo, 1.2::brushwork ::, realistic, 1.2::oil painting (medium) ::, impressionism, ink wash painting, canvas (medium)",
+   "k": "f589d66d5c",
+   "kinds": [
+    "Арт"
+   ],
+   "added": 1798918284,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti0ac",
+   "name": "Акварель-масло, пастель, лёгкая",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.8::artist:yoneyama mai ::, 0.8::artist:vivinos ::, 1.4::artist:orie h ::, 1.2::artist:thenintlichen96 ::, 1.2::artist:otonoha aika ::, 1.3::artist:aleksi remes ::, faux traditional media, watercolor (medium), 1.3::brushwork ::, 1.4::oil painting (medium) ::, loose brushwork, pastel colors, acrylic paint (medium)",
+   "k": "f5fd79e34c",
+   "kinds": [
+    "Арт",
+    "Пастель"
+   ],
+   "added": 1798918285,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti0ep",
+   "name": "Карандаш + акварель, полутон",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:nao (bestrollever), artist:kanipoposu, artist:wakame (vhai26uhykmqb9k), artist:shiroma (mamiko), artist:neekosiah, artist:ofgwr, graphite (medium), watercolor (medium), sketch, halftone",
+   "k": "a98265c19f",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798918285,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti0it",
+   "name": "Живопись, свечение",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:kyezzzz, artist:iotaectoplasm, artist:satsuki kei, artist:tixnen, artist:nixeu, artist:heilanshuimuchu, 0.3::artist:misawa hiroshi ::, 1.5::artist:hanaseto ::, 1.2::artist:nat the lich ::, 1.5::artist:christian angel ::, bloom, painterly, intricate details, cinematic lighting",
+   "k": "b2dee7a24d",
+   "kinds": [
+    "Арт"
+   ],
+   "added": 1798918285,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti0mp",
+   "name": "Яркий плоский цвет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:stu-dts ::, artist:dino (dinoartforame), artist:sanbonzakura, 1.2::artist:smokerichi ::, 1.15::artist:velinxi ::, 1.2::artist:minoru uwutemp ::, 0.8::artist:my nameisyoon ::, artist:akramness, 1.15::artist:kotteri ::, artist:aogisa, 1.2::artist:inaeda kei ::, artist:maccha mochancc, flat color, high key",
+   "k": "1f64611c07",
+   "kinds": [],
+   "added": 1798918285,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti0qe",
+   "name": "Хоррор, зерно, аберрация",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:zumochi ::, artist:pecopecosupipi, artist:rrr (reason), 1.3::film grain ::, 1.3::chromatic aberration ::, horror (theme), surreal, photo background",
+   "k": "e588700883",
+   "kinds": [],
+   "added": 1798918285,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti0ul",
+   "name": "VHS, сканлайны, ретро-цвет",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:hotatenshi, artist:heilanshuimuchu, artist:nat the lich, artist:nixeu, artist:whaleoil, artist:iotaectoplasm, 1.2::artist:kyezzzz ::, 1.3::artist:orie h ::, artist:qyzhiaiyisheng, 1.4::scanlines ::, 1.5::film grain ::, 1.5::vhs artifacts ::, 1.3::chromatic aberration ::, 1.3::realistic ::",
+   "k": "e4df5743c4",
+   "kinds": [
+    "Линия",
+    "Ретро"
+   ],
+   "added": 1798918285,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti0yu",
+   "name": "Живопись, абстрактный мазок, VHS",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:chocosong, artist:arowana2111, artist:colon br, artist:bacheally, artist:senzzang, artist:liowig, artist:laoshi wo hao e, 1.3::painterly ::, depth of field, vhs artifacts, 1.3::film grain ::",
+   "k": "af7aef8a2f",
+   "kinds": [
+    "Арт"
+   ],
+   "added": 1798918285,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti12n",
+   "name": "Пастель, мягкий свет лица",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.3::artist:fungi542 ::, 1.2::artist:mgong520 ::, 1.2::artist:atie1225 ::, artist:lm7 (op-center), 1.2::artist:nameno92372763 ::, 1.3::artist:96dgd ::, pastel colors, soft lighting",
+   "k": "1d4494c12d",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798918286,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti16l",
+   "name": "Масло-акрил, зерно",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "1.2::artist:qyzhiaiyisheng ::, artist:nocopyrightgirl, artist:zishengtian123, artist:atie1225, artist:mino iii, artist:iro (mywife sunny), artist:kyezzzz, 1.4::oil painting (medium) ::, 1.3::acrylic paint (medium) ::, film grain",
+   "k": "5a409d8ea3",
+   "kinds": [
+    "Арт"
+   ],
+   "added": 1798918286,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti1ar",
+   "name": "Без контура, кривая линия, жуть",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:love cacao, artist:noriuma, artist:memuro, 1.3::artist:nat the lich ::, artist:kamu (poulro), artist:xixizi, 1.6::no lineart ::, 1.4::painterly ::, 1.3::watercolor (medium) ::, 1.2::blurry ::, 1.4::dark ::, 1.4::sketch ::, 1.2::horror (theme) ::",
+   "k": "f1f77849aa",
+   "kinds": [
+    "Линия"
+   ],
+   "added": 1798918286,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti1eh",
+   "name": "Неон-пиксель, синий с белым",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "artist:kendy (revolocities), artist:yomiya sateko, 1.7::artist:ran chiiipye ::, artist:rolua, neon palette, limited palette, blue theme, pixel art, crosshatching, inverted colors",
+   "k": "0deccf54e5",
+   "kinds": [
+    "Глянец"
+   ],
+   "added": 1798918286,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti1id",
+   "name": "Живопись, тонкая линия, импасто",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "0.4::artist:cutesexyrobutts ::, 1.1::artist:huangdanlan ::, 1.1::artist:qyzhiaiyisheng ::, 1.5::artist:weisuoxin ::, 1.4::artist:lfacras ::, 1.3::artist:remsrar ::, 1.2::artist:hatena (nazequestion) ::, 1.2::artist:kyezzzz ::, 1.3::painterly ::, 1.3::film grain ::, 1.3::vhs artifacts ::, 1.3::impasto ::, 1.5::intricate details ::",
+   "k": "e7301a1ea5",
+   "kinds": [
+    "Арт",
+    "Линия"
+   ],
+   "added": 1798918286,
+   "by": "находка"
+  },
+  {
+   "id": "umyeti1mo",
+   "name": "Акварель, кьяроскуро, контраст",
+   "model": "v5",
+   "drawn": "v5",
+   "house": false,
+   "tags": "2::artist:memuro ::, 1.5::artist:mipi (u3u 00) ::, artist:kittew, 1.5::artist:ggubii1710 ::, 1.4::artist:zipsunz ::, artist:kradebii, 1.6::artist:oversleep ::, artist:nat the lich, artist:kinutaku, artist:yonchan, rim lighting, 1.2::high contrast ::, 1.2::film grain ::, 1.2::chiaroscuro ::, traditional media, watercolor (medium)",
+   "k": "c1f1db945f",
+   "kinds": [
+    "Пастель"
+   ],
+   "added": 1798918286,
+   "by": "находка"
   }
  ]
 };
