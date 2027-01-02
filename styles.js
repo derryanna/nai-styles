@@ -4543,7 +4543,7 @@ window.LIB = {
   },
   {
    "id": "umyetyic8",
-   "name": "Свой · блики и глаза",
+   "name": "Дерри-блики",
    "model": "v5",
    "drawn": "v5",
    "house": false,
@@ -4558,7 +4558,7 @@ window.LIB = {
   },
   {
    "id": "umyetyiia",
-   "name": "Свой · блики, глаза, ресницы",
+   "name": "Дерри-блики · ресницы",
    "model": "v5",
    "drawn": "v5",
    "house": false,
@@ -4573,7 +4573,7 @@ window.LIB = {
   },
   {
    "id": "umyetyimd",
-   "name": "Свой · блики, ресницы, контраст",
+   "name": "Дерри-блики · ресницы, контраст",
    "model": "v5",
    "drawn": "v5",
    "house": false,
